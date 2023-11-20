@@ -252,7 +252,7 @@ SDK actions definition has been strongly simplified
 
 ```kotlin
 KaleyraVideo.conference.callActions 
-    = CallUI.Actions.default + FileShare
+    = CallUI.Action.default + FileShare
 ```
 </td>
 <td>
@@ -294,7 +294,7 @@ BandyerSDK.getInstance().configure(
 
 ```kotlin
 KaleyraVideo.conversation.chatActions 
-    = ChatUI.Actions.default
+    = ChatUI.Action.default
 ```
 </td>
 <td>

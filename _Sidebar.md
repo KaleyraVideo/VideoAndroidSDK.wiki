@@ -6,7 +6,7 @@
 1. [Get started](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Get-Started)
 1. [Terminology](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Terminology)
 1. [Android Studio Setup](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Android-Studio-Setup)
-1. [Initialize KaleyraVideo SDK](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Initialize-KaleyraVideoSDK)
+1. [Configure KaleyraVideo SDK](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Initialize-KaleyraVideoSDK)
 1. [Connect KaleyraVideo SDK](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Connect-VideoAndroidSDK)
     - [Connect](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Initialize-BandyerSDKClient#connect-kaleyravideo-sdk)
     - [Disconnect](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Initialize-BandyerSDKClient#disconnect-kaleyravideo-sdk)

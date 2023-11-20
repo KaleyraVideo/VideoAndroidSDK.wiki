@@ -47,7 +47,7 @@
 
 # Migrations
 
-[Upgrade to v4.+](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Upgrade-to-Bandyer-SDK-v4.x)
+[Upgrade to v4.+](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Upgrade-to-Kaleyra-Video-SDK-v4.x)
 
 # Other
 [Pricing](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Pricing)

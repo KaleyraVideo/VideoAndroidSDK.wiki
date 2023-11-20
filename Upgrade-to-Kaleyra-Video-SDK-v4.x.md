@@ -13,9 +13,9 @@ The new version of the SDK brings a lot of new features and simplifies the integ
 - jvmTarget = "1.8"
 
 ## UI fully re-written in compose
- - For more details you can view the open-sourced code here (https://github.com/Bandyer/Bandyer-Android-Design)
+ - For more details you can view the open-sourced code of this repo
 
-##  APIs Exposure changes
+##  APIs changes
  The APIs will no longer be made with Java-flavored. They will be fully developed in Kotlin and for it only. 
  > | N.B. The SDK will continue to work with Java projects, it just will not be beautiful when used in java.
 
@@ -32,9 +32,9 @@ The new version of the SDK brings a lot of new features and simplifies the integ
 val configuration = Configuration(
 	"mAppId_xxx",  
 	Environment.Sandbox,
-	Region.Eu, // europe - parlante
-// httpStack,  
-// logger
+	Region.Europe, // or Region.India or Region.US
+        // httpStack,  
+        // logger
 )
 KaleyraVideo.configure(configuration)
 
@@ -66,7 +66,7 @@ BandyerSDK.getInstance().configure(configuration)
 
 ```kotlin
 KaleyraVideo.connect("userA",  { expiresAt ->
-    // Result.success("fetchedTokenFromYourServer") // Result.fail()
+    Result.success("fetchedTokenFromYourServer") // or Result.fail()
 }) // returns a Deferred<User>
  ```
 </td>
@@ -251,7 +251,8 @@ SDK actions definition has been strongly simplified
 <td>
 
 ```kotlin
-KaleyraVideo.conference.callActions = CallUI.Actions.default + FileShare
+KaleyraVideo.conference.callActions 
+    = CallUI.Actions.default + FileShare
 ```
 </td>
 <td>
@@ -292,7 +293,8 @@ BandyerSDK.getInstance().configure(
 <td>
 
 ```kotlin
-KaleyraVideo.conversation.chatActions = ChatUI.Actions.default
+KaleyraVideo.conversation.chatActions 
+    = ChatUI.Actions.default
 ```
 </td>
 <td>
@@ -369,7 +371,10 @@ BandyerSDK.getInstance().callModule?.addCallObserver(callObserver)
 <td>
 
 ```kotlin
-call.recording.state.onEach {  println("recordingState=$it") }.launchIn(MainScope())
+call.recording
+    .flatMapLatest { it.state }
+    .onEach {  println("recordingState=$it") }
+    .launchIn(MainScope())
 ```
 </td>
 <td>
@@ -395,7 +400,7 @@ call.addCallRecordingObserver(callRecordingObserver)
 <td>
 
 ```kotlin
-chat.state.onEach {  println("chatState=$it") }.launchIn(MainScope())
+chat.state.onEach { println("chatState=$it") }.launchIn(MainScope())
 ```
 </td>
 <td>
@@ -416,9 +421,9 @@ BandyerSDK.getInstance().chatModule?.addChatObserver(chatObserver)
 
 ```kotlin
 // for the call
-BandyerSDK.conference.state.onEach {  println("conferenceState=$it") }.launchIn(MainScope())
+BandyerSDK.conference.state.onEach { println("conferenceState=$it") }.launchIn(MainScope())
 // for the chat
-BandyerSDK.conversation.state.onEach {  println("conversationState=$it") }.launchIn(MainScope())
+BandyerSDK.conversation.state.onEach { println("conversationState=$it") }.launchIn(MainScope())
 ```
 </td>
 <td>
@@ -446,7 +451,7 @@ Have been removed as they are not needed.
 call.withFeedback = true // or false
 ```
 
-#### FeedbackUI
+#### DisableProximity
 ```kotlin
 call.disableProximity = true // or false
 ```

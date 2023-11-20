@@ -1,3 +1,5 @@
+To start a call please refer to the following snippet:
+
 ```kotlin 
 val callUI: Result<CallUI> = KaleyraVideo.conference.call(listOf("userB")) {
     preferredType = Call.PreferredType.audioVideo() // or audioUpgradable(), audioOnly() 

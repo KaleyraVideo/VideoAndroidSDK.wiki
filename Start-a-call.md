@@ -1,13 +1,26 @@
 ```kotlin 
-KaleyraVideo.conference.call(listOf("userB")) { 
-	// vararg preferredType = Call.PreferredType.audioOnly() 
-	// audioUpgradable(), audioVideo() 
-	// recordingType = Call.Recording.Type.manual() /* or Call.Recording.Type.automatic() */
-	// maxDuration = 60L /* max duration in seconds >= 60 */
-}: Result<CallUI>
+val callUI: Result<CallUI> = KaleyraVideo.conference.call(listOf("userB")) {
+    preferredType = Call.PreferredType.audioVideo() // or audioUpgradable(), audioOnly() 
+    // recordingType = Call.Recording.Type.manual() /* or Call.Recording.Type.automatic() */
+    // maxDuration = 60L /* max duration in seconds >= 60 */
+}.getOrNull()
 ```
 
 ## Listen for call events/errors
 
-Register as an observer as shown 
-[here](https://github.com/Bandyer/Bandyer-Android-SDK/wiki/Observe-call-events)
+```kotlin
+callUI.state
+        .onEach { println("callState=$it") }
+        .launchIn(MainScope())
+```
+
+## Update displayed call actions
+
+Call actions represents capabilities that are enabled on the call UI.
+To update or modify the call actions please refer to the following snippet:
+
+```kotlin
+KaleyraVideo.conference.callActions = CallUI.Action.default + CallUI.Action.FileShare + CallUI.Action.ScreenShare
+```
+
+Please follow the CallUI.Action documentation to get all the available actions.

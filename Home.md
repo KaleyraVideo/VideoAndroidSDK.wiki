@@ -15,4 +15,4 @@ This SDK provides a full well thought UI&UX that can be customized without the n
 
 **You just need to decide if you want to start a call and/or a chat with someone!!**
 
-Now let's [GET STARTED!](https://github.com/Bandyer/Bandyer-Android-SDK/wiki/Get-Started) 🚀
+Now let's [GET STARTED!](https://github.com/KaleyraVideo/KaleyraVideo-SDK/wiki/Get-Started) 🚀

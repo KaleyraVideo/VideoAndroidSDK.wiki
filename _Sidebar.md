@@ -31,10 +31,6 @@
 
 [Call UI Display Mode](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-UI-Display-Mode)
 
-[User Identity Verification](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/User-Identity-Verification)
-
-[Unexpected exception handling](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Unexpected-exception-handling)
-
 [Reduce APK size](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Reduce-the-APK-size)
 
 [Proguard](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Proguard)
@@ -47,7 +43,7 @@
 
 # Customize UI
 
-🎨  &nbsp; [UI customization](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Upgrade-to-Bandyer-SDK-v4.x)
+🎨  &nbsp; [UI customization](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Customize-UI)
 
 # Migrations
 

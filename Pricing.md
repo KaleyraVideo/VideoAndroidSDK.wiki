@@ -1,1 +1,1 @@
-Contact us at [https://www.kaleyra.com/video/](https://www.kaleyra.com/video/) to get your [Credentials](hhttps://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Get-Your-Credentials) if you don't have them yet!
+Contact us [here](https://www.kaleyra.com/video/#Kaleyra-Video-Contact-Us-Form) to get your [Credentials](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Get-Your-Credentials) if you don't have them yet!

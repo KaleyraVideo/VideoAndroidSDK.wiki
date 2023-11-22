@@ -9,8 +9,8 @@ In order to configure the KaleyraVideoSDK correctly the following is required:
 ```kotlin
 val configuration = Configuration(
         appId = appConfiguration.appId,
-        environment = Environment.create(appConfiguration.environment),
-        region = Region.create(appConfiguration.region),
+        environment = Environment.Sandbox // Production,
+        region = Region.Europe // India, US,
         logger = object : PriorityLogger() {
 
             override fun verbose(tag: String, message: String) {

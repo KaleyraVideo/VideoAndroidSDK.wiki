@@ -22,7 +22,7 @@ KaleyraVideo.userDetailsProvider = { userIds: List<String> ->
 
 Since every client had to provide a *User Details Provider* implementation in order to obtain user display name and image customization on the client call and chat UIs, has now been released a new convenient and centralized way to achieve the same result.
 
-We refer to this newly released API as **<i>Server Side User Details Provider</i>**.
+We refer to this function as **<i>Server Side User Details Provider</i>**.
 
 In order to enable this functionality you must specify a valid `user_details_provider_url` through the [company update rest API](https://developers.kaleyra.io/reference/video-v2-company-put).
 

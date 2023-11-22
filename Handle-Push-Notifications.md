@@ -16,7 +16,7 @@ We highly recommend to add push notification to your app in oder to receive inco
 > [Learn more about FCM](https://firebase.google.com/docs/cloud-messaging/)<br/>[Learn more about OneSignal](https://documentation.onesignal.com/docs)
 
 ## Client side steps required:
-- Implement your client listener for notifications (FCM, OneSignal or any others) depends on the notification framework you have decided to use.
+- Implement your client listener for notifications (FCM, HMS, OneSignal or any others) depends on the notification framework you have decided to use.
 - Once received the notification you will need to give the payload of the notification to our SDK. In case your application handles different types of notifications be sure to forward only the payload meant for our SDK (the one you have received from the webhook)
 
 ## Client handle Payload 
@@ -66,4 +66,40 @@ The push notification payload received by your app is just a simple json contain
       }
    }
 }
+```
+
+## Sequence Diagram
+```mermaid
+sequenceDiagram
+    autonumber
+    box Client
+    actor Alice
+    participant App
+    end
+    box rgb(250,250,250) NotificationService
+    participant FCM/HMS
+    end
+    box Your Enterprise Services
+    participant Cloud as Application Server
+    participant Cloud_DB as Database
+    end
+    box rgb(250,250,250) Kaleyra Enterprise
+    participant KaleyraCloud as Kaleyra Rest Api
+    participant KaleyraVideoSDK
+    end
+    Alice-)App: Log-in
+    FCM/HMS-)App: receive devicePushToken
+    App-)Cloud:request_access : your_credentials, devicePushToken
+    Cloud-)Cloud_DB: add devicePushToken to kaleyra_user_id
+    Cloud-)KaleyraCloud:get_credentials(user_id, api_key)
+    KaleyraCloud-)Cloud:kaleyra_user_access_token
+    Cloud-)App: access_success: kaleyra_user_id, kaleyra_user_access_token
+    App-)Alice: connected
+    KaleyraCloud-)Cloud:on_call_incoming(caller_user_id,[callee_user_id],room_id...)
+    Cloud-)Cloud_DB:get_listDevicePushToken(kaleyra_user_id)
+    Cloud-)FCM/HMS:sendNotification(listDevicePushToken, on_call_incoming_payload)
+    FCM/HMS-)App:receiveNotification(on_call_incoming_payload)
+    App-)KaleyraVideoSDK:connect(kaleyra_user_id, kaleyra_user_access_token)
+    Note over App,KaleyraVideoSDK: repeat steps 3-7 to get the kaleyra_user_id, kaleyra_user_access_token
+    KaleyraVideoSDK-)Alice: Call Ringing Screen
 ```

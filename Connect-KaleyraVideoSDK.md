@@ -1,10 +1,10 @@
 The KaleyraVideo represents the main facade of the SDK.
 
-### Before Initialization
+### Before Connection
 
-To initialize the KaleyraVideo you will need first to create an user via KaleyraVideo REST-API
+To connect the KaleyraVideo you will need first to create an user via KaleyraVideo REST-API
 
-https://docs.bandyer.com/Bandyer-RESTAPI/#create-user
+https://developers.kaleyra.io/reference/video-v2-sdk-post
 
 ### Connect KaleyraVideo SDK
 

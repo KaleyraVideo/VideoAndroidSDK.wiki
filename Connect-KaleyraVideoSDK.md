@@ -8,7 +8,7 @@ https://docs.bandyer.com/Bandyer-RESTAPI/#create-user
 
 ### Connect KaleyraVideo SDK
 
-BandyerSDK can be connected in two ways:
+KaleyraVideo SDK can be connected in two ways:
 
 - via *<b>access token</b>*
 - via *<b>access link</b>*
@@ -39,7 +39,7 @@ The session that will be created using the call url link as access link will las
 
 In addition the only chat accessibile will be the chat related to the current call specified by the call link url.
 
-Remember to configure the BandyerSDK as described [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Initialize-KalveyraVideoSDK#configure-kaleyravideosdk).
+Remember to configure the KaleyraVideoSDK as described [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Initialize-KalveyraVideoSDK#configure-kaleyravideosdk).
 
 To connect via a call url please refer to the following code:
 
@@ -50,10 +50,10 @@ lifecycleScope.launch {
 }
 ```
 
-At the end of the call the BandyerSDK will be automatically disconnected and all persisted data will be cleared as well.
+At the end of the call the KaleyraVideoSDK will be automatically disconnected and all persisted data will be cleared as well.
 
 
-Note that if BandyerSDK is already connected via access token, connecting via access link with the same user or with another user is not allowed. The current access link session must be ended before connecting again.
+Note that if KaleyraVideoSDK is already connected via access token, connecting via access link with the same user or with another user is not allowed. The current access link session must be ended before connecting again.
 
 
 ### Disconnect KaleyraVideo SDK

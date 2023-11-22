@@ -14,10 +14,6 @@ To connect an USB camera please check that the device supports the OTG (USB On-T
 
 To import the plugin extension please add the following line to your app's build.gradle dependencies as well as the Kaleyra Video Android SDK.
 
-#### Latest extension usb camera version:
-
-![Download](https://badgen.net/maven/v/metadata-url/maven.bandyer.com/releases/com/kaleyra/video-extension-external-camera/maven-metadata.xml)
-
 ```groovy
 implementation(platform("com.kaleyra:video-sdk-bom:$kaleyraVideoSdkVersion"))
 implementation "com.kaleyra:video-extension-external-camera"

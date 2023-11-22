@@ -27,5 +27,5 @@ implementation 'com.kaleyra:video-glasses-sdk'
 ```
 
 > In case you are not experienced
-> see [here](https://github.com/KaleyraVideo/VideoAndroidSDK/blob/main/app/build.gradle) to get a better idea on where it should be added
+> see [here](https://github.com/KaleyraVideo/VideoAndroidSDK/blob/main/app/build.gradle#L118) to get a better idea on where it should be added
 

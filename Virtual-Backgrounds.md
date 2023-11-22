@@ -16,7 +16,5 @@ The virtual background extension is optional and can be imported adding the foll
 
 ```groovy
 implementation(platform("com.kaleyra:video-sdk-bom:$kaleyraVideoSdkVersion"))
-implementation "kaleyra:video-extension-virtual-background:$extensionVirtualBackgroundVersion"
-
-
+implementation "kaleyra:video-extension-virtual-background"
 ```

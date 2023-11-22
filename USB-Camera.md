@@ -19,7 +19,7 @@ To import the plugin extension please add the following line to your app's build
 ![Download](https://badgen.net/maven/v/metadata-url/maven.bandyer.com/releases/com/kaleyra/video-extension-external-camera/maven-metadata.xml)
 
 ```groovy
-
-implementation "com.kaleyra:video-extension-external-camera:$extensionExternalCameraVersion"
+implementation(platform("com.kaleyra:video-sdk-bom:$kaleyraVideoSdkVersion"))
+implementation "com.kaleyra:video-extension-external-camera"
 
 ```

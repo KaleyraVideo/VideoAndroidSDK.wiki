@@ -24,9 +24,9 @@ Incoming calls and chat messages are automatically retrieved when connect api is
 Be sure to connect the KaleyraVideo SDK when a push notification is received.
 
 ```kotlin
-KaleyraVideo.connect("userId") {
-	Result.Success("token")
-}
+KaleyraVideo.connect("userId", accessTokenProvider = { date: Date ->
+   Result.success("token")
+})
 ```
 
 ## Sequence Diagram

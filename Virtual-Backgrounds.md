@@ -14,13 +14,8 @@ To update a company via REST api please refer to this [link](https://developers.
 
 The virtual background extension is optional and can be imported adding the following dependency to your app's build.gradle file as well as the Kaleyra Video SDK.
 
-
-#### Latest Virtual Background Extension version:
-
-![Download](https://badgen.net/maven/v/metadata-url/maven.bandyer.com/releases/com/kaleyra/video-extension-virtual-background/maven-metadata.xml)
-
 ```groovy
-
+implementation(platform("com.kaleyra:video-sdk-bom:$kaleyraVideoSdkVersion"))
 implementation "kaleyra:video-extension-virtual-background:$extensionVirtualBackgroundVersion"
 
 

@@ -33,8 +33,8 @@ As mentioned above, the best use case scenario for the **Server Side User Detail
 Despite what has been mentioned, the **User Details Provider** will be maintained for those integrations that cannot relay on webhook implementations.
 
 More details about the REST integration of the **Server Side User Details Provider** can be found 
-[here](https://docs.bandyer.com/Bandyer-RESTAPI/#remote-user-details-provider).
+[here](https://developers.kaleyra.io/reference/video-server-side-user-details-provider).
 
-In order to use the **<i>Server Side User Details Provider</i>** on Android, once implemented the REST integration, it will uniquely needed to remove the provider user details provider on the BandyerSDK singleton, if previously set. 
+In order to use the **<i>Server Side User Details Provider</i>** on Android, once implemented the REST integration, it will be needed to remove the provider user details provider on the KaleyraVideo singleton, if previously set. 
 
 <u>**N.B** If a **Server Side User Details Provider** webhook has been defined server side, remember that the provider and formatter implemented by the client have more priority over the server side, so be careful as the client side implementation of the **User Details Provider** API will override the user details coming from the **Server Side User Details Provider**.</u>

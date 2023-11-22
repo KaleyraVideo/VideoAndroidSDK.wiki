@@ -473,7 +473,7 @@ Please add this service in order to handle edge cases when the Token expires and
 Add the following service to the **AndroidManifest.xml** inside the application tag
 ```xml
 <service  
-  android:name=".DemoCollaborationUIService"  
+  android:name=".DemoAppKaleyraVideoService"  
   android:exported="false">  
     <intent-filter>  
         <!-- Do not modify this -->  

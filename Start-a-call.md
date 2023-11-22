@@ -8,13 +8,9 @@ val callUI: Result<CallUI> = KaleyraVideo.conference.call(listOf("userB")) {
 }.getOrNull()
 ```
 
-## Listen for call events/errors
 
-```kotlin
-callUI.state
-        .onEach { println("callState=$it") }
-        .launchIn(MainScope())
-```
+## Listen for call events/errors
+See the documentation [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Observe-call-events)
 
 ## Update displayed call actions
 

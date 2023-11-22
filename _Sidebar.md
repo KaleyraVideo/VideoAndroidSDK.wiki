@@ -31,8 +31,6 @@
 
 [Call UI Display Mode](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-UI-Display-Mode)
 
-[Reduce APK size](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Reduce-the-APK-size)
-
 [Proguard](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Proguard)
 
 # Extensions

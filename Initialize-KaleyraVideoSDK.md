@@ -1,5 +1,5 @@
 ## Configure KaleyraVideo SDK
-In order to configure the BandyerSDK correctly the following is required:
+In order to configure the KaleyraVideoSDK correctly the following is required:
 
 - Setup a KaleyraVideo SDK configuration with [appId](https://github.com/KaleyraVideo/KaleyraVideoSDK/wiki/Get-Your-Credentials)
 - Specify an Environment (Production or Sandbox)

@@ -17,7 +17,7 @@
 1. [Start a Chat](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Start-a-chat)
 1. [Observe Chat Events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Observe-Chat-Events)
 1. [Handle Push Notifications](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications)
-1. [Handle External Links](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-External-Links)
+1. [Handle Links](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Links)
 
 
 # User Details Display Customization

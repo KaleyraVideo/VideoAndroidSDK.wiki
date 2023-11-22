@@ -2,7 +2,7 @@ The KaleyraVideo represents the main facade of the SDK.
 
 ### Before Connection
 
-To connect the KaleyraVideo you will need first to create an user via KaleyraVideo REST-API
+To use the Kaleyra's services you will need first to create an user via KaleyraVideo REST-API
 
 https://developers.kaleyra.io/reference/video-v2-sdk-post
 

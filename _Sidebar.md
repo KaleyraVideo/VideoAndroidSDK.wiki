@@ -43,7 +43,7 @@
 
 # Theme Customization
 
-🎨  &nbsp; [Theme customization](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Theme-Customization)
+🎨  &nbsp; [Logo&Colors](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Theme-Customization)
 
 # Migrations
 

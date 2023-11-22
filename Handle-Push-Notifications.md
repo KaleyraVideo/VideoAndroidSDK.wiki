@@ -37,14 +37,14 @@ sequenceDiagram
     actor Alice
     participant App
     end
-    box rgb(250,250,250) NotificationService
+    box rgb(250,250,250,0.5) NotificationService
     participant FCM/HMS
     end
     box Your Enterprise Services
     participant Cloud as Application Server
     participant Cloud_DB as Database
     end
-    box rgb(250,250,250) Kaleyra Enterprise
+    box rgb(250,250,250,0.5) Kaleyra Enterprise
     participant KaleyraCloud as Kaleyra Rest Api
     participant KaleyraVideoSDK
     end

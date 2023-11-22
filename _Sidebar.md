@@ -41,9 +41,9 @@
 
 [Virtual Backgrounds](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Virtual-Backgrounds)
 
-# Customize UI
+# Theme Customization
 
-🎨  &nbsp; [UI customization](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Customize-UI)
+🎨  &nbsp; [Theme customization](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Theme-Customization)
 
 # Migrations
 

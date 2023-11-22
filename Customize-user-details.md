@@ -24,7 +24,7 @@ Since every client had to provide a *User Details Provider* implementation in or
 
 We refer to this newly released API as **<i>Server Side User Details Provider</i>**.
 
-In order to enable this functionality you must specify a valid `user_details_provider_url` through the [company update rest API](https://docs.bandyer.com/Bandyer-RESTAPI/#update-company).
+In order to enable this functionality you must specify a valid `user_details_provider_url` through the [company update rest API](https://developers.kaleyra.io/reference/video-v2-company-put).
 
 The provider url, if defined, will be used as an endpoint to request the details of the users through an http post request whenever a client needs to display some user details.
 

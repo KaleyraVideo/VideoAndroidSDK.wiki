@@ -6,7 +6,7 @@ We currently support usage for the following cpu architectures:
 * x86
 * x86_64
 
-> **Including Bandyer Android SDK will include in your app all the native libraries for all the cpu architectures.**
+> **Including Kaleyra Video Android SDK will include in your app all the native libraries for all the cpu architectures.**
 
 ---
 ## How to reduce size

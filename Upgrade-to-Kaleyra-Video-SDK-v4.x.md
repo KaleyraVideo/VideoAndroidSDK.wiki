@@ -502,8 +502,8 @@ KaleyraVideo.userDetailsProvider = { userIds: List<String> ->
 
 ### Server Theme customization
 Since every client had to provide a *Theme* implementation in order to customize the client call and chat UIs, has now been integrated a new convenient and centralized way to achieve the same result.
-### [Logo Customization](https://developers.kaleyra.io/reference/video-v2-companythemelogo-put)
-### [Theme Customization](https://developers.kaleyra.io/reference/video-v2-companytheme-put)
+#### [Logo Customization](https://developers.kaleyra.io/reference/video-v2-companythemelogo-put)
+#### [Theme Customization](https://developers.kaleyra.io/reference/video-v2-companytheme-put)
 
 ### Client Theme customization
 

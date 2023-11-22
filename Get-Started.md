@@ -15,13 +15,15 @@ allprojects {
 Add this line into **app/build.gradle** file:
 
 ```gradle
-implementation 'com.kaleyra:video-sdk:$latestVideoSDKVersion'
+implementation(platform("com.kaleyra:video-sdk-bom:$kaleyraVideoSdkVersion"))
+implementation 'com.kaleyra:video-sdk'
 ```
 
 or use the sdk for smartglasses:
 
 ```gradle
-implementation 'com.kaleyra:video-glasses-sdk:$latestVideoSDKVersion'
+implementation(platform("com.kaleyra:video-sdk-bom:$kaleyraVideoSdkVersion"))
+implementation 'com.kaleyra:video-glasses-sdk'
 ```
 
 > In case you are not experienced

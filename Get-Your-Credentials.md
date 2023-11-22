@@ -1,4 +1,4 @@
-To integrate the Bandyer Android SDK you will need a **mobile appId**.
+To integrate the Kaleyra Video Android SDK you will need a **mobile appId**.
 
 Before integrating KaleyraVideo SDK, you need first to get valid credentials. 
 

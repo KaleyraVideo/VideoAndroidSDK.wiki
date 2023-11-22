@@ -18,7 +18,7 @@ KaleyraVideo SDK can be connected in two ways:
 The connect API <b>must be called after</b> that the configure API has been invoked.
 The token should be provided to the lambda function passed to the *connect* api as a Result<String> object.
 
-```java 
+```kotlin 
 lifecycleScope.launch {
 	val deferredUser: Deferred<User> = KaleyraVideo.connect("userId") {
 		// retrieve asynchronously the user token and then return it as a Result<String>
@@ -59,20 +59,20 @@ Note that if KaleyraVideoSDK is already connected via access token, connecting v
 ### Disconnect KaleyraVideo SDK
 To disconnect KaleyraVideo invoke the following method:
 
-```java
+```kotlin
 KaleyraVideo().disconnect();
 ```
 
 ### Reset KaleyraVideo SDK
 To reset the configuration and will also disconnect the KaleyraVideo invoke the following method:
 
-```java
+```kotlin
 KaleyraVideo.reset();
 ```
 
 ### Clear all user data
 Call disconnect API with optional boolean parameter set to _true_ to delete all the local data saved for the userAlias used for the KaleyraVideo initialization.
 
-```java
-KaleyraVideo.disconnect(true);
+```kotlin
+KaleyraVideo.disconnect(clearSavedData = true);
 ```

@@ -489,7 +489,7 @@ class DemoAppKaleyraVideoService : KaleyraVideoService() {
 }
 ```
 
-## UserDetailsProvider
+## Client UserDetailsProvider
 
 ```kotlin
 KaleyraVideo.userDetailsProvider = { userIds: List<String> ->
@@ -500,23 +500,22 @@ KaleyraVideo.userDetailsProvider = { userIds: List<String> ->
 
 ## Theme customization
 
-```kotlin
-val theme = Theme(
-    default = Theme.DefaultStyle.Day // Night or System
-    day = Style( 
-        logo = Uri.Empty,
-        colors = Colors(
-            secondary = Color.Black
-        )
-    }
-    night = Style(
-        logo = Uri.Empty,
-        colors = Colors(
-            secondary = Color.Red
-        )
-    )   
-    fontFamily = FontFamily.SansSerif,
-)
+### Server Theme customization
+Since every client had to provide a *Theme* implementation in order to customize the client call and chat UIs, has now been integrated a new convenient and centralized way to achieve the same result.
+### [Logo Customization](https://developers.kaleyra.io/reference/video-v2-companythemelogo-put)
+### [Theme Customization](https://developers.kaleyra.io/reference/video-v2-companytheme-put)
 
-KaleyraVideo.theme = theme
+### Client Theme customization
+
+```kotlin
+KaleyraVideo.theme = CompanyUI.Theme(
+	fontFamily = androidx.compose.ui.text.font.FontFamily.SansSerif,
+	defaultStyle = CompanyUI.Theme.DefaultStyle.System,
+	day = CompanyUI.Theme.Style(
+		logo = Uri.parse("https.//example.com/your-logo.png"), 
+		colors = CompanyUI.Theme.Colors(secondary = Color(0xFF0087E2))),
+	night = CompanyUI.Theme.Style(
+		logo = Uri.parse("https.//example.com/your-logo.png"), 
+		colors = CompanyUI.Theme.Colors(secondary = Color.Yellow))
+)
 ```

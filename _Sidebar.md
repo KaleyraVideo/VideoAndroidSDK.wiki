@@ -27,7 +27,7 @@
 # More
 [Logging](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Logging)
 
-[KaleyraVideoSDK State Observer](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/KaleyraVideoSDK-Observers)
+[KaleyraVideo State&Synchronization Observer](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/KaleyraVideoSDK-Observers)
 
 [Call UI Display Mode](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-UI-Display-Mode)
 

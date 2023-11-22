@@ -1,4 +1,4 @@
-Since v1.5.0 it is provided a way to change how the call UI should be displayed while the Bandyer SDK has an ongoing call.
+It's possible to change how the call UI should be displayed while the Bandyer SDK has an ongoing call.
 
 The call UI can be displayed in the following display modes:
 

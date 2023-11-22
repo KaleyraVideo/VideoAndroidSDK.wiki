@@ -13,10 +13,10 @@ We highly recommend to add push notification to your app in oder to receive inco
 - Listen server-side for webhook coming from Bandyer.
 >(Discover how your backend can be notified with upcoming call events registering event hook *on_call_incoming* here: [https://docs.bandyer.com/Bandyer-RESTAPI/#webhooks](https://docs.bandyer.com/Bandyer-RESTAPI/#webhooks)).
 - Forward the data you have received via the webhook to your Android Application with a push notification framework of your choice (FCM, OneSignal or others) 
-> [Learn more about FCM](https://firebase.google.com/docs/cloud-messaging/)<br/>[Learn more about OneSignal](https://documentation.onesignal.com/docs)
+> [Learn more about FCM](https://firebase.google.com/docs/cloud-messaging/)<br/>[Learn more about Huawei Push Kit](https://developer.huawei.com/consumer/en/hms/huawei-pushkit/)<br/>[Learn more about OneSignal](https://documentation.onesignal.com/docs)
 
 ## Client side steps required:
-- Implement your client listener for notifications (FCM, HMS, OneSignal or any others) depends on the notification framework you have decided to use.
+- Implement your client listener for notifications (FCM, Huawei PushKit, OneSignal or any others) depends on the notification framework you have decided to use.
 - Once received the notification you will need to give the payload of the notification to our SDK. In case your application handles different types of notifications be sure to forward only the payload meant for our SDK (the one you have received from the webhook)
 
 ## Client handle Payload 

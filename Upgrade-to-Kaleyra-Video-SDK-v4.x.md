@@ -482,8 +482,8 @@ Add the following service to the **AndroidManifest.xml** inside the application 
 </service>
 ```
 ```kotlin
-class DemoCollaborationUIService : CollaborationService() {  
-    override suspend fun onRequestNewCollaborationConfigure(): Unit {
+class DemoAppKaleyraVideoService : KaleyraVideoService() {  
+    override suspend fun onRequestKaleyraVideoConfigure(): Unit {
         // here you should configure the SDK
     } 
 }

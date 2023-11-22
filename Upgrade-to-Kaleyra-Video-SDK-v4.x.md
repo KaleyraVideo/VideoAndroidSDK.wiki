@@ -493,7 +493,7 @@ class DemoAppKaleyraVideoService : KaleyraVideoService() {
 
 ```kotlin
 KaleyraVideo.userDetailsProvider = { userIds: List<String> ->
-    Result.success(userIds.map { UserDetails(it, it, uriMock) })
+    Result.success(userIds.map { UserDetails(it,"Alice", Uri.EMPTY) })
 }
 ```
 

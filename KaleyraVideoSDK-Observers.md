@@ -1,5 +1,3 @@
-### State Observers
-
 KaleyraVideo SDK state can be observed as follows:
 
 ```kotlin

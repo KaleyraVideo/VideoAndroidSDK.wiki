@@ -8,7 +8,6 @@ val callUI: Result<CallUI> = KaleyraVideo.conference.call(listOf("userB")) {
 }.getOrNull()
 ```
 
-
 ## Listen for call events/errors
 See the documentation [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Observe-call-events)
 

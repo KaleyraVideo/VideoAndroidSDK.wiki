@@ -24,6 +24,6 @@ Call recording state can be observed as shown below:
 
 ```kotlin
 call.recording.flatMapLatest { it.state }.onEach { callRecordingState ->
-   Log.d("CALL RECORDING STATE", "$callRecordingState") // Call.Recording.Type.OnConnect or Call.Recording.Type.OnDemand or Call.Recording.Type.Never
+   Log.d("CALL RECORDING STATE", "$callRecordingState")
 }.launchIn(MainScope())
 ```

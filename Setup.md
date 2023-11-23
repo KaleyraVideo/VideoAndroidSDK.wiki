@@ -1,3 +1,14 @@
+## Get your Credentials
+
+To integrate the Kaleyra Video Android SDK you will need a **mobile appId**.
+
+Before integrating KaleyraVideo SDK, you need first to get valid credentials. 
+
+In order to to obtain credentials, you must contact our sales department [here](https://www.kaleyra.com/video/#Kaleyra-Video-Contact-Us-Form).
+
+> N.B.
+The appId is a string which starts with `mAppId_`
+
 ## Add Dependency
 
 [![Download](https://badgen.net/maven/v/metadata-url/https/maven.bandyer.com/releases/com/kaleyra/video-sdk/maven-metadata.xml?label=maven.bandyer.com/releases)](https://maven.bandyer.com/index.html#releases/com/kaleyra/video-sdk/)

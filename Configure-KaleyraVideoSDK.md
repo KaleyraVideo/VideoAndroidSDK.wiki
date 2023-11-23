@@ -14,6 +14,46 @@ val configuration = Configuration(
     )
 KaleyraVideo.configure(configuration)
 ```
+### KaleyraVideoService
+
+It is strongly recommended to implement the **abstract service <i>KaleyraVideoService</i>** in order to be notified whenever the KaleyraVideoSDk needs to be configured.
+
+The implementation of the **abstract service <i>KaleyraVideoService</i>** is useful for some edge cases such as when the app has been killed from the operating system and then a notification (e.g. kaleyra video chat notifications) is triggering the app restart but the <i>KaleyraVideo.configure(configuration)</i> method is not called.
+
+To implement the **abstract service <i>KaleyraVideoService</i>** please refer to the following snippet:
+
+```xml
+
+<!-- app manifest -->
+
+<service
+    android:name=".DemoAppKaleyraVideoService"
+    android:exported="false">
+        <intent-filter>
+            <!-- Do not modify this -->
+            <action android:name="kaleyra_video_sdk_configure" />
+        </intent-filter>
+</service>
+```
+
+```kotlin
+// KaleyraVideoService implementation
+
+class DemoAppKaleyraVideoService : KaleyraVideoService() {
+    
+    override suspend fun onRequestKaleyraVideoConfigure(): Unit = configure()
+
+    private fun configure() {
+        if (KaleyraVideo.isConfigured) return
+        val configuration = Configuration(
+            "appId",
+            Environment.Production,
+            Region.Europe
+        )
+        KaleyraVideo.configure(configuration)
+    }
+}
+```
 
 ### Optional&Advanced settings
 

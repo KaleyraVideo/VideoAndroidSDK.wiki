@@ -3,10 +3,10 @@
 
 # Integration
 1. [Setup](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup)
-  - [Get your credentials](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Get-Your-Credentials)
-  - [Add dependency](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Get-Started)
-  - [Android Studio Project Setup](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Android-Studio-Setup)
-  - [Configure KaleyraVideo](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Configure-KaleyraVideoSDK)
+   - [Get your credentials](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#Get-Your-Credentials)
+   - [Add dependency](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#Get-Started)
+   - [Android Studio Project Setup](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#Android-Studio-Setup)
+   - [Configure KaleyraVideo](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#Configure-KaleyraVideoSDK)
 1. [Use KaleyraVideo](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Connect-KaleyraVideoSDK)
     - [Connect](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Connect-KaleyraVideoSDK#connect-kaleyravideo-sdk)
     - [Disconnect](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Connect-KaleyraVideoSDK#disconnect-kaleyravideo-sdk)

@@ -62,6 +62,4 @@ class DemoAppKaleyraVideoService : KaleyraVideoService() {
 
 [Logging](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Logging) If you want to debug an issue you can plug-in your logging system.
 
-[Customize user details](https://github.com/KaleyraVideo/KaleyraVideoSDK/wiki/Customize-user-details) The userAliases cannot describe your users properly so if you would like to display in-chat or in-call users adequately for example name and surname, you must provide details for user alias with UserContactProvider interface.
-
-[Customize user details](https://github.com/KaleyraVideo/KaleyraVideoSDK/wiki/Customize-user-details#user-details-formatter) display The user details formatter is the interface that defines how to format a user provided. For example while in chat you may want to display the users email and while in call you may want to use the nickname.
+[Customize user details](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Customize-user-details#user-details-provider) The userId cannot describe your users properly so if you would like to display in-chat or in-call users adequately for example name and surname or avatar, you must provide details for user them with UserDetailsProvider interface.

@@ -3,7 +3,7 @@
 
 # Integration
 1. [Setup](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup)
-   - [Get your credentials](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#Get-Your-Credentials)
+   - [Get your credentials](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#get-your-credentials)
    - [Add dependency](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#Get-Started)
    - [Android Studio Project Setup](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#Android-Studio-Setup)
    - [Configure KaleyraVideo](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#Configure-KaleyraVideoSDK)

@@ -16,7 +16,7 @@ Whenever a call is recorded, the call recording type can be either *<b>manual</b
 
 ```kotlin
 call.recording.onEach { callRecordingType ->
-   Log.d("CALL RECORDING TYPE", "$callRecordingType") // Call.Recording.Type.OnConnect or Call.Recording.Type.OnDemand or Call.Recording.Type.Never
+   Log.d("CALL RECORDING TYPE", "$callRecordingType")
 }.launchIn(MainScope())
 ```
 

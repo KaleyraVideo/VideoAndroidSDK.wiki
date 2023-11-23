@@ -19,12 +19,9 @@ The connect API <b>must be called after</b> that the configure API has been invo
 The token should be provided to the lambda function passed to the *connect* api as a Result<String> object.
 
 ```kotlin 
-lifecycleScope.launch {
-	val deferredUser: Deferred<User> = KaleyraVideo.connect("userId") {
-		// retrieve asynchronously the user token and then return it as a Result<String>
-		Result.success("token")
-	}
-	deferredUser.await()
+KaleyraVideo.connect("userId") {
+    // retrieve asynchronously the user token and then return it as a Result<String>
+    Result.success("token")
 }
 ```
 
@@ -44,10 +41,7 @@ Remember to configure the KaleyraVideoSDK as described [here](https://github.com
 To connect via a call url please refer to the following code:
 
 ```kotlin
-lifecycleScope.launch {
-	val deferredUser: Deferred<User> = KaleyraVideo.connect("accessLink")
-	deferredUser.await()
-}
+KaleyraVideo.connect("accessLink")
 ```
 
 At the end of the call the KaleyraVideoSDK will be automatically disconnected and all persisted data will be cleared as well.

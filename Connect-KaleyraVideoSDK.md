@@ -20,7 +20,7 @@ The token should be provided to the lambda function passed to the *connect* api 
 
 ```kotlin 
 KaleyraVideo.connect("userId") {
-    // retrieve asynchronously the user token and then return it as a Result<String>
+    // retrieve asynchronously the user token and then return it as a Result
     Result.success("token")
 }
 ```

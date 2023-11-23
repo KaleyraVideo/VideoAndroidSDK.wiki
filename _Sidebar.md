@@ -2,7 +2,7 @@
 [Home](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Home)
 
 # Integration
-1. [Setup]
+1. [Setup](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup)
   - [Get your credentials](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Get-Your-Credentials)
   - [Add dependency](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Get-Started)
   - [Android Studio Project Setup](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Android-Studio-Setup)

@@ -30,7 +30,10 @@ To implement the **abstract service <i>KaleyraVideoService</i>** please refer to
     android:name=".DemoAppKaleyraVideoService"
     android:exported="false">
         <intent-filter>
-            <!-- Do not modify this -->
+            <!-- 
+              Do not modify this, the action must be set with value "kaleyra_video_sdk_configure" 
+              to let this service be started from the KaleyraVideoSDK
+            -->
             <action android:name="kaleyra_video_sdk_configure" />
         </intent-filter>
 </service>

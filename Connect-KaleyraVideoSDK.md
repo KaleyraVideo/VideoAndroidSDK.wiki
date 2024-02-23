@@ -2,9 +2,8 @@ The KaleyraVideo represents the main facade of the SDK.
 
 ### Before Connection
 
-To use the Kaleyra's services you will need first to create an user via KaleyraVideo REST-API
 
-https://developers.kaleyra.io/reference/video-v2-sdk-post
+
 
 ### Connect KaleyraVideo SDK
 
@@ -12,6 +11,11 @@ KaleyraVideo SDK can be connected in two ways:
 
 - via *<b>access token</b>*
 - via *<b>access link</b>*
+
+> [!IMPORTANT]
+> - The *userID* should aready exists in our service. Your backend needs to create it by invoking this api [create_user](https://developers.kaleyra.io/reference/video-v2-user-post)
+> - The *accessToken* should be generated from your backend by invoking this api [get_credentials](https://developers.kaleyra.io/reference/video-v2-sdk-post). Be aware that it expires. The callback will be called multiple times every time a new token is needed to refresh the user session.
+> - The *accessLink* should be generated from your backend by invoking this api[create_room}(https://developers.kaleyra.io/reference/video-v2-room-post). Be aware that it can only be used to enter in a room and when that room is closed/deleted it will automatically expire. 
 
 ### Connecting with an access token
 

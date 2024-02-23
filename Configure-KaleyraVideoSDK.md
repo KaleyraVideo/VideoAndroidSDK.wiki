@@ -1,7 +1,7 @@
 ## Configure KaleyraVideo SDK
 In order to configure the KaleyraVideoSDK correctly the following is required:
 
-- Setup a KaleyraVideo SDK configuration with [appId](https://github.com/KaleyraVideo/KaleyraVideoSDK/wiki/Get-Your-Credentials)
+- Setup a KaleyraVideo SDK configuration with [appId](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Get-Your-Credentials)
 - Specify an Environment (Production or Sandbox)
 - Specify the connection Region
 - Pass the configuration as a parameter to the configure method of KaleyraVideo instance.

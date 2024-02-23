@@ -36,7 +36,7 @@ The session that will be created using the call url link as access link will las
 
 In addition the only chat accessibile will be the chat related to the current call specified by the call link url.
 
-Remember to configure the KaleyraVideoSDK as described [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Initialize-KalveyraVideoSDK#configure-kaleyravideosdk).
+Remember to configure the KaleyraVideoSDK as described [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Configure-KaleyraVideoSDK#configure-kaleyravideo-sdk).
 
 To connect via a call url please refer to the following code:
 

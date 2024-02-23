@@ -1,1 +1,1 @@
-Anything unclear or inaccurate? Please let us know by submitting an [Issue](https://github.com/KaleyraVideo/KaleyraVideoSDK/issues) or write us [here](https://www.kaleyra.com/video/#Kaleyra-Video-Contact-Us-Form).
+Anything unclear or inaccurate? Please let us know by submitting an [Issue](https://github.com/KaleyraVideo/VideoAndroidSDK/issues) or write us [here](https://www.kaleyra.com/video/#Kaleyra-Video-Contact-Us-Form).

@@ -20,9 +20,9 @@ KaleyraVideo.theme = CompanyUI.Theme(
 	defaultStyle = CompanyUI.Theme.DefaultStyle.System,
 	day = CompanyUI.Theme.Style(
 		logo = Uri.parse("https.//example.com/your-logo.png"), 
-		colors = CompanyUI.Theme.Colors(seed = Color(0xFF0087E2))),
+		colors = CompanyUI.Theme.Colors(secondary = Color(0xFF0087E2))),
 	night = CompanyUI.Theme.Style(
 		logo = Uri.parse("https.//example.com/your-logo.png"), 
-		colors = CompanyUI.Theme.Colors(seed = Color.Yellow))
+		colors = CompanyUI.Theme.Colors(secondary = Color.Yellow))
 )
 ```

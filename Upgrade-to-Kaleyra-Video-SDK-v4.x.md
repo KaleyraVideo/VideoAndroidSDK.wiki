@@ -150,6 +150,8 @@ BandyerSDK.getInstance().reset()
 ## Handle push notifications
 You no longer need to give any payload to the KaleyraVideo.
 You are only required to configure & connect the KaleyraVideo.
+
+Please follow the client side requirements as specified [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications#client-side-steps-required).
 > N.B. After the connect the KaleyraVideo will auto sync with the incoming calls and chat messages 
 
 ## Start a call
@@ -468,8 +470,8 @@ MainScope().launch {
 ####  User Identity Verification
 **Has been removed**
 
-## CollaborationService
-Please add this service in order to handle edge cases when the Token expires and the application has been murdered from the user or the system.
+## KaleyraVideoService
+Please add this abstract service in order to handle edge cases when the Token expires and the application has been murdered from the user or the system.
 Add the following service to the **AndroidManifest.xml** inside the application tag
 ```xml
 <service  

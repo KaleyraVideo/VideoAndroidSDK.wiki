@@ -1,4 +1,4 @@
-We highly recommend to add push notification to your app in oder to receive incoming calls even when the app is killed. 
+We highly recommend to implement push notifications in your app in oder to receive incoming calls even when the app is killed. 
 
 ## Be Aware
 - Doze mode requires highPriority in FCM (Android 6.0+) [for more info](https://developer.android.com/training/monitoring-device-state/doze-standby)
@@ -16,18 +16,25 @@ We highly recommend to add push notification to your app in oder to receive inco
 > [Learn more about FCM](https://firebase.google.com/docs/cloud-messaging/)<br/>[Learn more about Huawei Push Kit](https://developer.huawei.com/consumer/en/hms/huawei-pushkit/)<br/>[Learn more about OneSignal](https://documentation.onesignal.com/docs)
 
 ## Client side steps required:
-- Implement your client listener for notifications (FCM, Huawei PushKit, OneSignal or any others) depends on the notification framework you have decided to use.
-- Once received the notification you will need to give the payload of the notification to our SDK. In case your application handles different types of notifications be sure to forward only the payload meant for our SDK (the one you have received from the webhook)
+- Whenever your app uses **FCM** or **Huawei** push services (or wrapper libs such as OneSignal and others) the notification payload will be automatically intercepted by the SDK. 
+- As additional step **it is required** to implement the **abstract service KaleyraVideoService** as explained [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Configure-KaleyraVideoSDK#kaleyravideoservice), in order to configure and connect the Kaleyra Video SDK after the notification payload has been intercepted to properly prompt incoming calls to the user or display new chat messages as android notifications.
+---
+- It is also possible to deactivate the automatic push notification handling strategy by settings the relative option as follows:
+``` kotlin
+KaleyraVideo.pushNotificationInterceptorOption = PushNotificationHandlingStrategy.Manual
+// or KaleyraVideo.pushNotificationInterceptorOption = PushNotificationHandlingStrategy.Automatic as default behaviour
+```
 
-## Client handle Payload 
-Incoming calls and chat messages are automatically retrieved when connect api is invoked.
-Be sure to connect the KaleyraVideo SDK when a push notification is received.
+- If manual push notification handling strategy has been set, **it is required** to implement your client listener for notifications (FCM, Huawei PushKit, OneSignal or any others) depending on the notification framework you have decided to use.
+- Then, once received the notification, after that the payload has been recognized as an incoming call or chat Kaleyra Video payload, you will need to connect the Kaleyra Video SDK as follows:
 
 ```kotlin
 KaleyraVideo.connect("userId", accessTokenProvider = { requestDate: Date ->
    Result.success("token")
 })
 ```
+
+- The incoming call or new chat messages will be automatically retrieved by the SDK after that has been connected. If a call is incoming this will be prompted to the user as well as new chat messages will be shown in the notification area as android notifications.
 
 ## Sequence Diagram
 ```mermaid

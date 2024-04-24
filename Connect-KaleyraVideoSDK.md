@@ -1,7 +1,7 @@
 The KaleyraVideo represents the main facade of the SDK.
 
 ### Before Connection
-An *userID* should already exists in our service. Your backend needs to create it by invoking this api [create_user](https://developers.kaleyra.io/reference/video-v2-user-post)
+A *userID* should already exists in our service. Your backend needs to create it by invoking this api [create_user](https://developers.kaleyra.io/reference/video-v2-user-post)
 
 ### Connect KaleyraVideo SDK
 

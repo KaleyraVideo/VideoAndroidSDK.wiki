@@ -16,9 +16,9 @@ KaleyraVideo.configure(configuration)
 ```
 ### KaleyraVideoService
 
-It is strongly recommended to implement the **abstract service <i>KaleyraVideoService</i>** in order to be notified whenever the KaleyraVideoSDk needs to be configured.
+It is **strongly recommended** to implement the **abstract service <i>KaleyraVideoService</i>** in order to be notified whenever the KaleyraVideoSDk needs to be configured and connected.
 
-The implementation of the **abstract service <i>KaleyraVideoService</i>** is useful for some edge cases such as when the app has been killed from the operating system and then a notification (e.g. kaleyra video chat notifications) is triggering the app restart but the <i>KaleyraVideo.configure(configuration)</i> method is not called.
+The implementation of the **abstract service <i>KaleyraVideoService</i>** is useful for some edge cases such as when the app has been killed from the operating system and then a notification (e.g. kaleyra video or chat notifications) is triggering the app restart but the <i>KaleyraVideo.configure(configuration)</i> and <i>KaleyraVideo.connect(userId) { requestToken(loggedUserId) }</i> methods have not been called.
 
 To implement the **abstract service <i>KaleyraVideoService</i>** please refer to the following snippet:
 
@@ -54,6 +54,12 @@ class DemoAppKaleyraVideoService : KaleyraVideoService() {
             Region.Europe
         )
         KaleyraVideo.configure(configuration)
+    }
+    
+    override fun onRequestKaleyraVideoConnect() = connect()
+
+    private fun connect() {
+        KaleyraVideo.connect("userId") { requestToken("userId") }
     }
 }
 ```

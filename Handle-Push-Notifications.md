@@ -17,7 +17,7 @@ We highly recommend to implement push notifications in your app in oder to recei
 
 ## Client side steps required:
 - Whenever your app uses **FCM** or **Huawei** push services (or wrapper libs such as OneSignal and others) the notification payload will be automatically intercepted by the SDK. 
-- As additional step **it is required** to implement the **abstract service KaleyraVideoService** as explained [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Configure-KaleyraVideoSDK#kaleyravideoservice), in order to configure and connect the Kaleyra Video SDK after the notification payload has been intercepted to properly prompt incoming calls to the user or display new chat messages as android notifications.
+- The only required step is to implement the **abstract service KaleyraVideoService** as explained [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Configure-KaleyraVideoSDK#kaleyravideoservice), in order to configure and connect the Kaleyra Video SDK after the notification payload has been intercepted to properly prompt incoming calls to the user or display new chat messages as android notifications.
 ---
 - It is also possible to deactivate the automatic push notification handling strategy by settings the relative option as follows:
 ``` kotlin

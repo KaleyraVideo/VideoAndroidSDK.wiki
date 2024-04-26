@@ -20,7 +20,7 @@ KaleyraVideo.connectionServiceOption = ConnectionServiceOption.Disabled
 
 - **Enforced**: if running android version is > api 28, PHONE permission will be required when the call UI appears, if denied the call is automatically ended.
 
-- **Disabled**: PHONE permission will not be asked as well as no connection service will be started, the legacy audio session will be used in order to route and display audio devices (this mode is useful for edge use cases such as italian Areu company which requires a gsm call and a Kaleyra video voip call to be connected at the same time).
+- **Disabled**: PHONE permission will not be asked as well as no connection service will be started, the voip call will be placed anyway but this could possibly overlap with system gsm/3g/VoLTE/VoWIFI calls.
 
 --- 
 
@@ -32,8 +32,8 @@ Bluetooth headphones are ringing **with their default ringtone** on incoming cal
 
 Smartwatches that exposes bluetooth headset capabilities can be used to answer, and capture audio and reproduce the audio call streams (this is not available without connection service usage). 
 
-Call handle info will be displayed onto external devices such as automotive bluetooth, smartwatches, etc (if contacts permission has been optionally granted by user).
+Call handle info will be displayed onto external devices such as automotive bluetooth, smartwatches, etc (if contacts permission has been optionally granted by the user).
 
-Physical buttons on bluetooth headsets **can be used to answer/hangup calls** such in a gsm call (this is not available using default legacy audio session).
+Physical buttons on bluetooth headsets **can be used to answer/hangup calls** such in a system gsm/3g/VoLTE/VoWIFI call (this is not available using default legacy audio session).
 
-**No need to grant NOTIFICATION permission on android > 12** in order to incoming call notifications being prompted to the user.
+**No need to grant NOTIFICATION permission on android > 12** in order to prompt incoming call android notifications to the user.

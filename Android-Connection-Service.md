@@ -11,10 +11,9 @@ The connection service is enabled by default using Kaleyra Video SDK > 4.0.0-rc0
 ## ConnectionServiceOption 
 
 ``` kotlin
+KaleyraVideo.connectionServiceOption = ConnectionServiceOption.Enabled // default option
 KaleyraVideo.connectionServiceOption = ConnectionServiceOption.Enforced
 KaleyraVideo.connectionServiceOption = ConnectionServiceOption.Disabled
-// default option
-KaleyraVideo.connectionServiceOption = ConnectionServiceOption.Enabled
 ```
 
 - **Enabled**: if running android version is > api 28, PHONE permission will be required when the call UI appears, if denied, or running android version is < api 28, the call will be connected anyway and it will be used the legacy audio session in order di route and display audio devices. 

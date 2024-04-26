@@ -18,7 +18,7 @@ KaleyraVideo.connectionServiceOption = ConnectionServiceOption.Disabled
 
 - **Enabled**: if running android version is > api 28, PHONE permission will be required when the call UI appears, if denied, or running android version is < api 28, the call will be connected anyway and it will be used the legacy audio session in order di route and display audio devices. 
 
-- **Enforced**: if running android version is > api 28, PHONE permission will be required when the call UI appears, if denied the call is automatically ended (same experience of whatsapp).
+- **Enforced**: if running android version is > api 28, PHONE permission will be required when the call UI appears, if denied the call is automatically ended.
 
 - **Disabled**: PHONE permission will not be asked as well as no connection service will be started, the legacy audio session will be used in order to route and display audio devices (this mode is useful for edge use cases such as italian Areu company which requires a gsm call and a Kaleyra video voip call to be connected at the same time).
 

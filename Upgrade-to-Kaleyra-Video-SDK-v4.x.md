@@ -467,8 +467,7 @@ MainScope().launch {
 }
 ```
 
-####  User Identity Verification
-**Has been removed**
+####  User Identity Verification **Has been removed**
 
 ## KaleyraVideoService
 Please add this abstract service in order to handle edge cases when the Token expires and the application has been murdered from the user or the system.

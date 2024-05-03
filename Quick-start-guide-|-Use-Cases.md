@@ -57,3 +57,9 @@ val callUI: Result<CallUI> = KaleyraVideo.conference.call(listOf("userB")) {
     // maxDuration = 60L /* max duration in seconds >= 60 */
 }.getOrNull()
 ```
+
+> [!TIP]
+> [Customize user details](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Customize-user-details#user-details-provider)
+
+> [!TIP]
+> [Customize displayed call actions](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)

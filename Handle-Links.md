@@ -22,7 +22,7 @@ To connect via a call url please refer to the following code:
 ```kotlin
 val configuration = Configuration(
 	"appId",
-	Environment.Production,
+	Environment.Sandbox,
 	Region.Europe // your registration region
 )
 KaleyraVideo.configure(configuration)
@@ -40,7 +40,7 @@ Once you have the preconditions you may connect the KaleyraVideo and then call t
 ```kotlin
 val configuration = Configuration(
 	"appId",
-	Environment.Production,
+	Environment.Sandbox,
 	Region.Europe // your registration region
 )
 

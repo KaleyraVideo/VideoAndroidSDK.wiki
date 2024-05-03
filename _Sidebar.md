@@ -34,8 +34,8 @@
    * [Android Connection Service](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Android-Connection-Service)
 
 ## Chat
-   * [Place a chat](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Start-a-chat)
-   * [Observe events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Start-a-chat#listen-for-chat-eventserrors)
+   * [Place a chat](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Chat)
+   * [Observe events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Chat#listen-for-chat-eventserrors)
 
 # Extensions
 

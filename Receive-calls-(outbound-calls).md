@@ -1,0 +1,49 @@
+**User logged-in on mobile sdk** *receives a call* from **Operator/User**
+
+1) implement abstract service KaleyraVideoService
+
+```xml
+<!-- app manifest -->
+<application>
+
+	<service
+   	 android:name=".DemoAppKaleyraVideoService"
+   	 android:exported="false">
+   	     <intent-filter>
+   	         <!-- 
+   	           Do not modify this, the action must be set with value "kaleyra_video_sdk_configure" 
+   	           to let this service be started from the KaleyraVideoSDK
+   	         -->
+   	         <action android:name="kaleyra_video_sdk_configure" />
+   	     </intent-filter>
+	</service>
+
+</application>	
+```
+
+```kotlin
+// KaleyraVideoService implementation
+
+class DemoAppKaleyraVideoService : KaleyraVideoService() {
+    
+    override suspend fun onRequestKaleyraVideoConfigure(): Unit = configure()
+
+    private fun configure() {
+        if (KaleyraVideo.isConfigured) return
+        val configuration = Configuration(
+            "appId",
+            Environment.Production,
+            Region.Europe // your registration region
+        )
+        KaleyraVideo.configure(configuration)
+    }
+    
+    override fun onRequestKaleyraVideoConnect() = connect()
+
+    private fun connect() {
+        KaleyraVideo.connect("userId") { requestToken("userId") }
+    }
+}
+```
+
+The KaleyraVideoSDK is now ready to receive and prompt outbound calls.

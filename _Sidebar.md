@@ -21,20 +21,17 @@
    * [Reset](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#reset-kaleyravideo-sdk)
    * [Delete user data](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#clear-all-user-data)
 
-[Conference Call](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows)
+[Call](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows)
    * [Get current call](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#get-current-call)
    * [Update display actions](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)
    * [Observe events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)
    * [Change display mode](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#call-ui-display-mode)
    * [Android Connection Service](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Android-Connection-Service)
 
-[Start a Chat](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Start-a-chat)
-
-[Observe Chat Events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Observe-Chat-Events)
+[Chat](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Start-a-chat)
+   * [Observe Chat Events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Observe-Chat-Events)
 
 [Handle Push Notifications](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications)
-
-[Handle Call Links](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Links)
 
 [Logging](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Logging)
 

@@ -51,7 +51,7 @@ class DemoAppKaleyraVideoService : KaleyraVideoService() {
 The KaleyraVideoSDK is now ready to receive and prompt outbound calls.
 
 ---
-## Place calls from Kaleyra Video SDK (inbound calls)
+## Place calls (inbound calls)
 
 **User logged-in on mobile sdk** *calls* another **user/operator**
 

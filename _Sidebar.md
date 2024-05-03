@@ -7,22 +7,22 @@
    - [Add dependency](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#add-dependency)
    - [Android Studio Project Setup](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#android-studio-project-setup)
 1. [Quick start guide | Use Cases](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Quick-start-guide-%7C-Use-Cases)
-    - [Receive calls (outbound calls)](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Receive-calls-(outbound-calls))
-    - [Place calls (inbound calls)](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Quick-start-guide-%7C-Use-Cases#place-calls-inbound-calls)
+   - [Receive calls (outbound calls)](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Receive-calls-(outbound-calls))   
+   - [Place calls (inbound calls)](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Quick-start-guide-%7C-Use-Cases#place-calls-inbound-calls)
     - [Call links](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Links)  
+1. [User Details Display Customization](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Customize-user-details#user-details-provider)
+1. [Handle Push Notifications](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications) 
 
 # Advanced topics
 ## KaleyraVideo Lifecycle
    * [Configure](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#configure-kaleyravideo-sdk)
+   * [Observe events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/KaleyraVideoSDK-Observers)
    * [Connect](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#connect-kaleyravideo-sdk)
    * [Disconnect](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#disconnect-kaleyravideo-sdk)
    * [Reset](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#reset-kaleyravideo-sdk)
    * [Delete user data](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#clear-all-user-data)
 
-## KaleyraVideo advanced
-   * [User Details Display Customization](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Customize-user-details#user-details-provider)
-   * [KaleyraVideo State&Synchronization Observer](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/KaleyraVideoSDK-Observers)
-   * [Handle Push Notifications](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications)
+## KaleyraVideo debug&release
    * [Logging](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Logging)
    * [Proguard](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Proguard)
 

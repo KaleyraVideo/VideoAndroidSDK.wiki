@@ -22,4 +22,4 @@ To update or modify the call actions please refer to the following snippet:
 KaleyraVideo.conversation.chatActions = ChatUI.Action.default
 ```
 
-Please follow the ChatUI.Action documentation to get all the available actions.
+Please follow the [ChatUI.Action documentation](https://kaleyravideo.github.io/VideoAndroidSDK/video-common-ui/com.kaleyra.video_common_ui/-chat-u-i/-action/index.html) to get all the available actions.

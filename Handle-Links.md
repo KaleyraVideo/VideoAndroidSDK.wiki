@@ -51,7 +51,7 @@ KaleyraVideo.connect("userId", accessTokenProvider = { requestDate: Date ->
              Result.success("token")
 })
 // now join the call
-KaleyraVideo.conference.joinUrl("https://link")
+val call: Result<CallUI> = KaleyraVideo.conference.joinUrl("https://link")
 ```
 
 ## Configure App to open supported links

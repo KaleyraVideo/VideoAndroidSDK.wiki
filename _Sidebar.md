@@ -1,7 +1,7 @@
 # Introduction
 [Home](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Home)
 
-# Integration
+# Basic Integration
 ### Project Setup
    * [Get your credentials](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#get-your-credentials)
    * [Add dependency](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#add-dependency)
@@ -15,7 +15,7 @@
 [User Details Display Customization](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Customize-user-details#user-details-provider)
 
 # Advanced topics
-## KaleyraVideo Lifecycle
+### KaleyraVideo Lifecycle
    * [Configure](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#configure-kaleyravideo-sdk)
    * [Observe events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/KaleyraVideoSDK-Observers)
    * [Connect](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#connect-kaleyravideo-sdk)
@@ -23,18 +23,18 @@
    * [Reset](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#reset-kaleyravideo-sdk)
    * [Delete user data](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#clear-all-user-data)
 
-## KaleyraVideo debug&release
+### KaleyraVideo debug&release
    * [Logging](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Logging)
    * [Proguard](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Proguard)
 
-## Conference - Call
+### Conference - Call
    * [Get current call](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#get-current-call)
    * [Update display actions](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)
    * [Observe events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)
    * [Change display mode](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#call-ui-display-mode)
    * [Android Connection Service](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Android-Connection-Service)
 
-## Conversation - Chat
+### Conversation - Chat
    * [Get active chats](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Chat#get-active-chats)
    * [Place a chat](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Chat)
    * [Update display actions](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Chat#update-displayed-chat-actions)

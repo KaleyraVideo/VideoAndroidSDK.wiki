@@ -1,6 +1,6 @@
 ## Receive calls (outbound calls)
 
-**Operator/User** *calls* **user logged-in on mobile sdk**
+**User logged-in on mobile sdk** *receives a call* from **Operator/User**
 
 1) implement abstract service KaleyraVideoService
 

@@ -51,7 +51,11 @@ class DemoAppKaleyraVideoService : KaleyraVideoService() {
 2) Place the call
 
 ```kotlin
-KaleyraVideo.conference.call(listOf("user1"))
+val callUI: Result<CallUI> = KaleyraVideo.conference.call(listOf("userB")) {
+    preferredType = Call.PreferredType.audioVideo() // or audioUpgradable(), audioOnly() 
+    // recordingType = Call.Recording.Type.manual() /* or Call.Recording.Type.automatic() */
+    // maxDuration = 60L /* max duration in seconds >= 60 */
+}.getOrNull()
 ```
 
 ---

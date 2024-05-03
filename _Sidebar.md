@@ -14,30 +14,27 @@
 1. [User Details Display Customization](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Customize-user-details#user-details-provider)
 
 # Advanced topics
-[Use KaleyraVideo](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK)
+## Use KaleyraVideo
    * [Configure](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#configure-kaleyravideo-sdk)
    * [Connect](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#connect-kaleyravideo-sdk)
    * [Disconnect](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#disconnect-kaleyravideo-sdk)
    * [Reset](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#reset-kaleyravideo-sdk)
    * [Delete user data](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#clear-all-user-data)
+   * [KaleyraVideo State&Synchronization Observer](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/KaleyraVideoSDK-Observers)
+   * [Handle Push Notifications](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications)
+   * [Logging](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Logging)
+   * [Proguard](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Proguard)
 
-[Call](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows)
+## Call
    * [Get current call](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#get-current-call)
    * [Update display actions](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)
    * [Observe events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)
    * [Change display mode](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#call-ui-display-mode)
    * [Android Connection Service](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Android-Connection-Service)
 
-[Chat](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Start-a-chat)
-   * [Observe Chat Events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Observe-Chat-Events)
-
-[Handle Push Notifications](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications)
-
-[Logging](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Logging)
-
-[KaleyraVideo State&Synchronization Observer](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/KaleyraVideoSDK-Observers)
-
-[Proguard](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Proguard)
+## Chat
+   * [Place a chat](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Start-a-chat)
+   * [Observe events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Observe-Chat-Events)
 
 # Extensions
 

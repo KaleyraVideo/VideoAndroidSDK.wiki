@@ -9,7 +9,7 @@
 ### Quick start guide | Use Cases
    * [Receive calls (outbound calls)](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Receive-calls-(outbound-calls))  
      - [Handle Push Notifications](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications) 
-   * [Place calls (inbound calls)](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Quick-start-guide-%7C-Use-Cases#place-calls-inbound-calls)
+   * [Place calls (inbound calls)](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Place-calls-(inbound-calls))
    * [Call links](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Links)
  
 [User Details Display Customization](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Customize-user-details#user-details-provider)

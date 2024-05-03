@@ -74,3 +74,9 @@ See our demo_app example or refer to android [official guide](https://developer.
                     android:scheme="https" />
 </intent-filter>
 ```
+
+> [!TIP]
+> [Customize user details](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Customize-user-details#user-details-provider)
+
+> [!TIP]
+> [Customize displayed call actions](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)

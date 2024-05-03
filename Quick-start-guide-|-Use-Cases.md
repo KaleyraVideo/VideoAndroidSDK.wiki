@@ -57,28 +57,3 @@ val callUI: Result<CallUI> = KaleyraVideo.conference.call(listOf("userB")) {
     // maxDuration = 60L /* max duration in seconds >= 60 */
 }.getOrNull()
 ```
-
----
-
-## Call links
-
-The best way to work with **<i>call urls</i>** is to connect Kaleyra Video SDK using the **<i>call url</i>** without authenticating with an access token. This will connect the Kaleyra Video SDK in a temporary session that lasts as long as the call.
-
-
-1) Configure KaleyraVideoSDK
-
-```kotlin
-val configuration = Configuration(
-	"appId",
-	Environment.Production,
-	Region.Europe // your registration region
-)
-KaleyraVideo.configure(configuration)
-```
-
-2) Connect **Kaleyra Video SDK** via **<i>access link</i>**. The created session will lasts as long as the call is ongoing.
-
-```kotlin
-KaleyraVideo.connect("https://sandbox.bandyer.com/eu/direct-rest-call-handler/xxxxxxxxxxxxxxxxxxxx")
-
-```

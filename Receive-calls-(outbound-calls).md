@@ -32,7 +32,7 @@ class DemoAppKaleyraVideoService : KaleyraVideoService() {
         if (KaleyraVideo.isConfigured) return
         val configuration = Configuration(
             "appId",
-            Environment.Production,
+            Environment.Sandbox,
             Region.Europe // your registration region
         )
         KaleyraVideo.configure(configuration)

@@ -27,14 +27,14 @@
    * [Logging](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Logging)
    * [Proguard](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Proguard)
 
-## Call
+## Conference - Call
    * [Get current call](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#get-current-call)
    * [Update display actions](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)
    * [Observe events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)
    * [Change display mode](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#call-ui-display-mode)
    * [Android Connection Service](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Android-Connection-Service)
 
-## Chat
+## Conversation - Chat
    * [Get active chats](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Chat#get-active-chats)
    * [Place a chat](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Chat)
    * [Update display actions](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Chat#update-displayed-chat-actions)

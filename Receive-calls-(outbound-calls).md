@@ -49,3 +49,8 @@ class DemoAppKaleyraVideoService : KaleyraVideoService() {
 ```
 
 The KaleyraVideoSDK is now ready to receive and prompt outbound calls.
+
+
+> [!TIP]
+> Check this guide to learn how to handle push notifications. [Handle Push Notifications](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications)
+

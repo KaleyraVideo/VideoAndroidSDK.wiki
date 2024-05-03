@@ -21,9 +21,13 @@
    * [Reset](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#reset-kaleyravideo-sdk)
    * [Delete user data](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#clear-all-user-data)
 
-[Start a Call](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Start-a-call)
-
-[Observe Call Events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Observe-call-events)
+[Conference Call](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows)
+   * [Place](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#place-a-call)
+   * [Get current](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#get-current-call)
+   * [Update display actions](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)
+   * [Observe events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)
+   * [Change display mode](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#call-ui-display-mode)
+   * [Android Connection Service](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Android-Connection-Service)
 
 [Start a Chat](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Start-a-chat)
 
@@ -36,10 +40,6 @@
 [Logging](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Logging)
 
 [KaleyraVideo State&Synchronization Observer](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/KaleyraVideoSDK-Observers)
-
-[Call UI Display Mode](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-UI-Display-Mode)
-
-[Android Connection Service](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Android-Connection-Service)
 
 [Proguard](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Proguard)
 

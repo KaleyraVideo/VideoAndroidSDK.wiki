@@ -41,7 +41,9 @@ class DemoAppKaleyraVideoService : KaleyraVideoService() {
     override fun onRequestKaleyraVideoConnect() = connect()
 
     private fun connect() {
-        KaleyraVideo.connect("userId") { requestToken("userId") }
+        KaleyraVideo.connect("userId", accessTokenProvider = { requestDate: Date ->
+             Result.success("token")
+       })
     }
 }
 ```

@@ -37,16 +37,20 @@ Note that if KaleyraVideoSDK is already connected via access token, connecting v
 To handle the url the **KaleyraVideo must be initialized and connected**!
 Once you have the preconditions you may connect the KaleyraVideo and then call the **joinUrl** api.
 
-```java
+```kotlin
 val configuration = Configuration(
 	"appId",
 	Environment.Production,
 	Region.Europe // your registration region
 )
+
 KaleyraVideo.configure(configuration)
+
+// connect to the services 
 KaleyraVideo.connect("userId", accessTokenProvider = { requestDate: Date ->
              Result.success("token")
 })
+// now join the call
 KaleyraVideo.conference.joinUrl("https://link")
 ```
 

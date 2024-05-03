@@ -1,10 +1,12 @@
 ## Current call 
+
 The current call can be intercepted by adding the following code
 ```kotlin
 KaleyraVideo.conference.call.onEach { call -> 
      
 }.launchIn(MainScope())
 ```
+
 
 ## Observe call events
 

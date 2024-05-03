@@ -16,25 +16,10 @@ We highly recommend to implement push notifications in your app in oder to recei
 > [Learn more about FCM](https://firebase.google.com/docs/cloud-messaging/)<br/>[Learn more about Huawei Push Kit](https://developer.huawei.com/consumer/en/hms/huawei-pushkit/)<br/>[Learn more about OneSignal](https://documentation.onesignal.com/docs)
 
 ## Client side steps required:
-- Whenever your app uses **FCM** or **Huawei** push services (or wrapper libs such as OneSignal and others) the notification payload will be automatically intercepted by the SDK. 
+- Whenever your app uses **FCM** or **Huawei** push services (or wrapper libs such as OneSignal and others) the notification payload will be automatically intercepted by the SDK and displayed.
 - The only required step is to implement the **abstract service KaleyraVideoService** as explained [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Configure-KaleyraVideoSDK#kaleyravideoservice), in order to configure and connect the Kaleyra Video SDK after the notification payload has been intercepted to properly prompt incoming calls to the user or display new chat messages as android notifications.
 ---
-- It is also possible to deactivate the automatic push notification handling strategy by settings the relative option as follows:
-``` kotlin
-KaleyraVideo.pushNotificationInterceptorOption = PushNotificationHandlingStrategy.Manual
-// or KaleyraVideo.pushNotificationInterceptorOption = PushNotificationHandlingStrategy.Automatic as default behaviour
-```
-
-- If manual push notification handling strategy has been set, **it is required** to implement your client listener for notifications (FCM, Huawei PushKit, OneSignal or any others) depending on the notification framework you have decided to use.
-- Then, once received the notification, after that the payload has been recognized as an incoming call or chat Kaleyra Video payload, you will need to connect the Kaleyra Video SDK as follows:
-
-```kotlin
-KaleyraVideo.connect("userId", accessTokenProvider = { requestDate: Date ->
-   Result.success("token")
-})
-```
-
-- The incoming call or new chat messages will be automatically retrieved by the SDK after that has been connected. If a call is incoming this will be prompted to the user as well as new chat messages will be shown in the notification area as android notifications.
+>| If your use-case requires the interception of the notifacation you should follow the [manual setup}()
 
 ## Sequence Diagram
 ```mermaid
@@ -110,3 +95,24 @@ The push notification payload received by your app is just a simple json contain
    }
 }
 ```
+
+## Manual Handling strategy:
+- Whenever your app uses **FCM** or **Huawei** push services (or wrapper libs such as OneSignal and others) the notification payload will be automatically intercepted by the SDK. 
+- The only required step is to implement the **abstract service KaleyraVideoService** as explained [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Configure-KaleyraVideoSDK#kaleyravideoservice), in order to configure and connect the Kaleyra Video SDK after the notification payload has been intercepted to properly prompt incoming calls to the user or display new chat messages as android notifications.
+---
+- It is also possible to deactivate the automatic push notification handling strategy by settings the relative option as follows:
+``` kotlin
+KaleyraVideo.pushNotificationInterceptorOption = PushNotificationHandlingStrategy.Manual
+// or KaleyraVideo.pushNotificationInterceptorOption = PushNotificationHandlingStrategy.Automatic as default behaviour
+```
+
+- If manual push notification handling strategy has been set, **it is required** to implement your client listener for notifications (FCM, Huawei PushKit, OneSignal or any others) depending on the notification framework you have decided to use.
+- Then, once received the notification, after that the payload has been recognized as an incoming call or chat Kaleyra Video payload, you will need to connect the Kaleyra Video SDK as follows:
+
+```kotlin
+KaleyraVideo.connect("userId", accessTokenProvider = { requestDate: Date ->
+   Result.success("token")
+})
+```
+
+- The incoming call or new chat messages will be automatically retrieved by the SDK after that has been connected. If a call is incoming this will be prompted to the user as well as new chat messages will be shown in the notification area as android notifications.

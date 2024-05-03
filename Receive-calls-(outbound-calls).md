@@ -52,12 +52,12 @@ The KaleyraVideoSDK is now ready to receive and prompt outbound calls.
 
 
 > [!TIP]
-> Check this guide to learn how to handle push notifications. [Handle Push Notifications](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications)
+> [Handle Push Notifications](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications)
 
 > [!TIP]
-> Check this guide to learn how to customize the displayed images and names of the participants. [Customize user details](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Customize-user-details#user-details-provider)
+> [Customize user details](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Customize-user-details#user-details-provider)
 
 > [!TIP]
-> Check this guide to learn how to customize the displayed actions in a call. [Customize displayed call actions](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)
+> [Customize displayed call actions](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)
 
 

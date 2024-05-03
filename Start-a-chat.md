@@ -4,7 +4,13 @@ To start a chat please refer to the following snippet
 KaleyraVideo.conversation.chat(currentActivity, listOf("userB")): Result<ChatUI> 
 ```
 ## Listen for chat events/errors
-See the documentation [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Observe-Chat-Events)
+To observe a chat that has started, has ended or has ended with an error is it necessary to listen for the chat state flow.
+
+```kotlin
+chat.state.onEach { chatState ->
+   Log.d("CHAT STATE", "$chatState")
+}.launchIn(MainScope())
+```
 
 ## Update displayed chat actions
 

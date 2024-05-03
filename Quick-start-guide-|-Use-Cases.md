@@ -1,4 +1,4 @@
-## Receive calls on Kaleyra Video SDK (outbound calls)
+## Receive calls (outbound calls)
 
 **Operator/User** *calls* **user logged-in on mobile sdk**
 

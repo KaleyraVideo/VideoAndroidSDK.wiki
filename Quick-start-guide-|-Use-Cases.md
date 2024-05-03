@@ -2,7 +2,7 @@
 
 **User logged-in on mobile sdk** *calls* another **user/operator**
 
-1) implement abstract service KaleyraVideoService
+## Implement abstract service KaleyraVideoService
 
 ```xml
 <!-- app manifest -->

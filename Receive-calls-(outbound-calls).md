@@ -1,6 +1,12 @@
 **User logged-in on mobile sdk** *receives a call* from **Operator/User**
 
-1) implement abstract service KaleyraVideoService
+> The operator can create the call using 
+- [restApi](https://developers.kaleyra.io/reference/video-make-a-video-call-with-rest-api)
+- [android sdk](https://github.com/KaleyraVideo/VideoAndroidSDK)
+- [iOS sdk](https://github.com/Bandyer/Bandyer-iOS-SDK)
+- [web sdk](https://github.com/Bandyer/Bandyer-Chat-Widget)
+
+## Implement abstract service KaleyraVideoService
 
 ```xml
 <!-- app manifest -->
@@ -49,7 +55,6 @@ class DemoAppKaleyraVideoService : KaleyraVideoService() {
 ```
 
 The KaleyraVideoSDK is now ready to receive and prompt outbound calls.
-
 
 > [!TIP]
 > [Handle Push Notifications](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications)

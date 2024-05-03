@@ -35,7 +35,7 @@
 
 ## Chat
    * [Place a chat](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Start-a-chat)
-   * [Observe events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Observe-Chat-Events)
+   * [Observe events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Start-a-chat#listen-for-chat-eventserrors)
 
 # Extensions
 

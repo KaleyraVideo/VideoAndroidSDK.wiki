@@ -20,11 +20,13 @@ Remember to configure the KaleyraVideoSDK as described [here](https://github.com
 To connect via a call url please refer to the following code:
 
 ```kotlin
+val configuration = Configuration(
+	"appId",
+	Environment.Production,
+	Region.Europe // your registration region
+)
 KaleyraVideo.configure(configuration)
-lifecycleScope.launch {
-	val deferredUser: Deferred<User> = KaleyraVideo.connect("https://link")
-	deferredUser.await()
-}
+val deferredUser: Deferred<User> = KaleyraVideo.connect("https://link")
 ```
 
 At the end of the call the KaleyraVideoSDK will be automatically disconnected and all persisted data will be cleared as well.
@@ -36,10 +38,15 @@ To handle the url the **KaleyraVideo must be initialized and connected**!
 Once you have the preconditions you may connect the KaleyraVideo and then call the **joinUrl** api.
 
 ```java
+val configuration = Configuration(
+	"appId",
+	Environment.Production,
+	Region.Europe // your registration region
+)
 KaleyraVideo.configure(configuration)
-KaleyraVideo.connect("userId") {
-   Result.Sucess("token")
-}
+KaleyraVideo.connect("userId", accessTokenProvider = { requestDate: Date ->
+             Result.success("token")
+})
 KaleyraVideo.conference.joinUrl("https://link")
 ```
 

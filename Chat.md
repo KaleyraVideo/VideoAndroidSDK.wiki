@@ -1,3 +1,10 @@
+## Get active chats
+You can get the active chats with the following code
+
+```kotlin
+KaleyraVideo.conversation.chats.onEach {  }.launchIn(MainScope())
+```
+
 ## Place a chat
 To start a chat please refer to the following snippet
 

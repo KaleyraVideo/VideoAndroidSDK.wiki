@@ -10,7 +10,7 @@ We highly recommend to implement push notifications in your app in oder to recei
    - https://github.com/WanghongLin/CRomAppWhitelist
 
 ## Server side steps required:
-- Listen server-side for webhook coming from Bandyer.
+- Listen server-side for webhook coming from Bandyer/KaleyraVideo.
 >(Discover how your backend can be notified with upcoming call events registering event hook *on_call_incoming* here: [Available WebHooks](https://developers.kaleyra.io/reference/video-v2-webhook-post#callbacks)).
 - Forward the data you have received via the webhook to your Android Application with a push notification framework of your choice (FCM, OneSignal or others) 
 > [Learn more about FCM](https://firebase.google.com/docs/cloud-messaging/)<br/>[Learn more about Huawei Push Kit](https://developer.huawei.com/consumer/en/hms/huawei-pushkit/)<br/>[Learn more about OneSignal](https://documentation.onesignal.com/docs)

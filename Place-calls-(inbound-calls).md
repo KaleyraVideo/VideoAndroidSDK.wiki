@@ -1,5 +1,3 @@
-## Place calls (inbound calls)
-
 **User logged-in on mobile sdk** *calls* another **user/operator**
 
 ## Implement abstract service KaleyraVideoService

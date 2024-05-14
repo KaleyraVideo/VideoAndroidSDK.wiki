@@ -99,7 +99,7 @@ The push notification payload received by your app is just a simple json contain
 }
 ```
 
-## Manual Handling strategy:
+## (Advanced) - Manual Handling strategy:
 - Whenever your app uses **FCM** or **Huawei** push services (or wrapper libs such as OneSignal and others) the notification payload will be automatically intercepted by the SDK. 
 - The only required step is to implement the **abstract service KaleyraVideoService** as explained [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Configure-KaleyraVideoSDK#kaleyravideoservice), in order to configure and connect the Kaleyra Video SDK after the notification payload has been intercepted to properly prompt incoming calls to the user or display new chat messages as android notifications.
 ---

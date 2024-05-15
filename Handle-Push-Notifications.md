@@ -105,8 +105,8 @@ The push notification payload received by your app is just a simple json contain
 ---
 - It is also possible to deactivate the automatic push notification handling strategy by settings the relative option as follows:
 ``` kotlin
-KaleyraVideo.pushNotificationInterceptorOption = PushNotificationHandlingStrategy.Manual
-// or KaleyraVideo.pushNotificationInterceptorOption = PushNotificationHandlingStrategy.Automatic as default behaviour
+KaleyraVideo.pushNotificationHandlingStrategy = PushNotificationHandlingStrategy.Manual
+// or KaleyraVideo.pushNotificationHandlingStrategy = PushNotificationHandlingStrategy.Automatic as default behaviour
 ```
 
 - If manual push notification handling strategy has been set, **it is required** to implement your client listener for notifications (FCM, Huawei PushKit, OneSignal or any others) depending on the notification framework you have decided to use.

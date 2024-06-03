@@ -6,7 +6,30 @@
 - [iOS sdk](https://github.com/Bandyer/Bandyer-iOS-SDK)
 - [web sdk](https://github.com/Bandyer/Bandyer-Chat-Widget)
 
-## Implement abstract service KaleyraVideoService
+## Add & Implement abstract service KaleyraVideoService
+
+Add this service in the Manifest.xml and configure it knowing the below behaviour.
+
+This service will be called every time the SDK requires to be configured or connected.
+
+### onRequestKaleyraVideoConfigure()
+This function will be called in the following scenarios:
+- The SDK has not been yet configured. 
+- The SDK requires to be configured to be able to connect to the right environment.
+- The SDK has been configured but due to a system behaviour it needs to be renewed.
+
+### onRequestKaleyraVideoConnect()
+This function will be called in the following scenarios:
+ - a kaleyra push notification has been received (with automatic handling strategy -[see here for more details](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications) )
+ - a call/chat has been created from the android client to another endpoint (not related to this use-case)
+ - the SDK has been connected and the app has come back in foreground from a background/lockscreen situation.
+
+If correctly implemented the function will connect to Kaleyra services and fetch the calls or chats.
+
+When you implement the connection you will be request to forward a jwt token via a callback **accessTokenProvider**. 
+
+You must get this token from your server that can request it to our server with an authenticated rest see [here](https://developers.kaleyra.io/reference/video-v2-sdk-post)
+
 
 ```xml
 <!-- app manifest -->

@@ -19,7 +19,7 @@ This function will be called in the following scenarios:
 ### onRequestKaleyraVideoConnect()
 This function will be called in the following scenarios:
  - a kaleyra push notification has been received (with automatic handling strategy -[see here for more details](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications) )
- - a call/chat has been created from the android client to another endpoint (related to [inbound calls](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Place-calls-(inbound-calls)))
+ - a call/chat has been created from the android client to another endpoint (related to [inbound calls use-case](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Place-calls-(inbound-calls)))
  - the SDK has been connected and the app has come back to foreground from a background/lockscreen situation.
 
 If correctly implemented the function will connect to Kaleyra services and fetch the calls or chats.

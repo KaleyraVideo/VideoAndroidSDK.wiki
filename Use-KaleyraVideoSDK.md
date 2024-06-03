@@ -137,3 +137,59 @@ Call disconnect API with optional boolean parameter set to _true_ to delete all 
 ```kotlin
 KaleyraVideo.disconnect(clearSavedData = true);
 ```
+
+
+
+## Connection strategy
+
+Kaleyra Video SDK will try to keep the connection alive with Kaleyra remote services as long as the <i>connect</i> api has been called and no <i>disconnect</i> or <i>reset</i> api has been invoked.
+
+This is done by implementing 2 different strategies:
+
+- <b>Token retry strategy
+- Infinite reconnect strategy</B>
+
+### Token retry strategy
+
+Unless SDK has been connected via [access link](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#connecting-with-an-access-link) (since in this case there is no need to refresh tokens), a refresh token mechanism is taking place while the SDK is connected. 
+Every time a new access token is requested in order to refresh the connection or when a token expiration error has been internally received from Kaleyra remote services, the [token provider](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Use-KaleyraVideoSDK#connecting-with-an-access-token) passed to the <i>connect</i> api will be invoked to obtain a new valid token from the integrating app.
+
+If a failure result is passed to the <i>token provider</i> or no success response is received within <b>15 seconds</b>, <b>2 other token requests attempts</b> will be executed to prevent momentary errors and obtain anyway a new valid token.
+
+| token retry attempt | initial delay time        |
+|---------------------|---------------------------|
+| 1                   | 0 seconds                 |
+| 2                   | 1 second + jitter         |
+| 3                   | 4 secnds + jitter         |
+
+```kotlin
+val jitter = Random.nextLong(LongRange(0L, TimeUnit.SECONDS.toMillis(2)))
+```
+
+A random jitter value between 0 seconds and 2 seconds is added to the delay time between requests in order to minimize side effects serverside when a huge amount of requests could have possibily been received serverside at the same time.
+
+### Infinite reconnection strategy
+
+When all the retry attemps to get a new valid token fail, an infinite reconnection strategy takes places in order to reconnect the SDK as soon as possible.
+Each reconnection attempt is interspersed with a delay calculated with an exponential backoff, in order to minimize transient network errors and preventing to much pressure serverside when a server could not be reached.
+
+At every infinite reconnection strategy attempt a new attemp (+ 2 other extra attempts) to get a new valid token will takes place as shown above.
+
+The following table summarizes what has been said so far.
+
+| infinite retry attempt | initial delay time   |
+|------------------------|----------------------|
+| 1                      | 0 seconds            |
+| 2                      | 3 seconds + jitter   |
+| 3                      | 9 seconds + jitter   |
+| 4                      | 27 seconds + jitter  |
+| 5                      | 60 seconds + jitter  |
+| 6                      | 120 seconds + jitter |
+
+```kotlin
+val jitter = Random.nextLong(LongRange(0L, TimeUnit.SECONDS.toMillis(2)))
+```
+
+<u><b>Following attempts will have a 60 seconds delay as initial delay time.</b></u>
+
+A random jitter value between 0 seconds and 2 seconds is added to the delay time between requests in order to minimize side effects serverside when a huge amount of requests could have possibily been received serverside at the same time.

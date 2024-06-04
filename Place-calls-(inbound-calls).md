@@ -49,9 +49,7 @@ You must get this token from your server that can request it to our server with 
 
 class DemoAppKaleyraVideoService : KaleyraVideoService() {
     
-    override suspend fun onRequestKaleyraVideoConfigure(): Unit = configure()
-
-    private fun configure() {
+    override suspend fun onRequestKaleyraVideoConfigure(): Unit {
         if (KaleyraVideo.isConfigured) return
         val configuration = Configuration(
             "appId",
@@ -61,9 +59,7 @@ class DemoAppKaleyraVideoService : KaleyraVideoService() {
         KaleyraVideo.configure(configuration)
     }
     
-    override fun onRequestKaleyraVideoConnect() = connect()
-
-    private fun connect() {
+    override fun onRequestKaleyraVideoConnect() {
         KaleyraVideo.connect("userId", accessTokenProvider = { requestDate: Date ->
              Result.success("token")
        })

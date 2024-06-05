@@ -160,7 +160,7 @@ If a failure result is passed to the <i>token provider</i> or no success respons
 |---------------------|---------------------------|
 | 1                   | 0 seconds                 |
 | 2                   | 1 second + jitter         |
-| 3                   | 4 secnds + jitter         |
+| 3                   | 4 seconds + jitter         |
 
 ```kotlin
 val jitter = Random.nextLong(LongRange(0L, TimeUnit.SECONDS.toMillis(2)))

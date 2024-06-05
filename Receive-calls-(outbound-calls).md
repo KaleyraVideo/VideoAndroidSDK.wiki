@@ -55,7 +55,7 @@ You must get this token from your server that can request it to our server with 
 
 class DemoAppKaleyraVideoService : KaleyraVideoService() {
     
-    override suspend fun onRequestKaleyraVideoConfigure(): Unit {
+    override fun onRequestKaleyraVideoConfigure(): Unit {
         if (KaleyraVideo.isConfigured) return
         val configuration = Configuration(
             "appId",

@@ -46,9 +46,7 @@ To implement the **abstract service <i>KaleyraVideoService</i>** please refer to
 
 class DemoAppKaleyraVideoService : KaleyraVideoService() {
     
-    override suspend fun onRequestKaleyraVideoConfigure(): Unit = configure()
-
-    private fun configure() {
+    override fun onRequestKaleyraVideoConfigure() {
         if (KaleyraVideo.isConfigured) return
         val configuration = Configuration(
             "appId",
@@ -58,9 +56,7 @@ class DemoAppKaleyraVideoService : KaleyraVideoService() {
         KaleyraVideo.configure(configuration)
     }
     
-    override fun onRequestKaleyraVideoConnect() = connect()
-
-    private fun connect() {
+    override fun onRequestKaleyraVideoConnect() {
         KaleyraVideo.connect("userId") { requestToken("userId") }
     }
 }

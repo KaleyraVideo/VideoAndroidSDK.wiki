@@ -54,13 +54,13 @@ KaleyraVideo SDK requires API 33, JDK 17, Java version 1.8 and has a minumin sdk
 
 ```groovy
 android {
-    compileSdkVersion 33
-    buildToolsVersion 33.0.0
+    compileSdkVersion 34
+    buildToolsVersion "34.0.0"
     
     defaultConfig {
         applicationId "com.example.demo_app"
         minSdkVersion 21
-        targetSdkVersion 33
+        targetSdkVersion 34
         
         [...]
    }

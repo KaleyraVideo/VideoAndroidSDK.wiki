@@ -6,9 +6,9 @@
 - [iOS sdk](https://github.com/Bandyer/Bandyer-iOS-SDK)
 - [web sdk](https://github.com/Bandyer/Bandyer-Chat-Widget)
 
-## Add & Implement abstract service KaleyraVideoService
+## Add & Implement abstract service KaleyraVideoInitializer
 
-This service will be called every time the SDK requires to be configured or connected.
+This App Initializer will be called every time the SDK requires to be configured or connected.
 
 ### onRequestKaleyraVideoConfigure()
 This function will be called in the following scenarios:
@@ -29,47 +29,47 @@ When you implement the connection you will be request to forward a jwt token via
 You must get this token from your server that can request it to our server with an authenticated rest see [here](https://developers.kaleyra.io/reference/video-v2-sdk-post)
 
 
-**Add this service in the Manifest.xml and configure it knowing the behaviour described above.**
+**Add this App Initializer in the Manifest.xml and configure it knowing the behaviour described above.**
 
 ```xml
 <!-- app manifest -->
+
 <application>
-
-	<service
-   	 android:name=".DemoAppKaleyraVideoService"
-   	 android:exported="false">
-   	     <intent-filter>
-   	         <!-- 
-   	           Do not modify this, the action must be set with value "kaleyra_video_sdk_configure" 
-   	           to let this service be started from the KaleyraVideoSDK
-   	         -->
-   	         <action android:name="kaleyra_video_sdk_configure" />
-   	     </intent-filter>
-	</service>
-
-</application>	
+[...]
+  <provider
+    android:name="androidx.startup.InitializationProvider"
+    android:authorities="${applicationId}.androidx-startup"
+    android:exported="false"
+    tools:node="merge">
+      <meta-data
+        android:name="com.kaleyra.demo_video_sdk.DemoAppKaleyraVideoInitializer"
+        android:value="androidx.startup" />
+  </provider>
+</application>
 ```
 
-```kotlin
-// KaleyraVideoService implementation
+Implement the App Initializer as follows:
 
-class DemoAppKaleyraVideoService : KaleyraVideoService() {
+```kotlin
+// KaleyraVideoInitializer implementation
+
+class DemoAppKaleyraVideoInitializer : KaleyraVideoInitializer() {
     
-    override fun onRequestKaleyraVideoConfigure(): Unit {
+    override fun onRequestKaleyraVideoConfigure() {
         if (KaleyraVideo.isConfigured) return
         val configuration = Configuration(
             "appId",
-            Environment.Sandbox,
-            Region.Europe // your registration region
+            Environment.Production,
+            Region.Europe
         )
         KaleyraVideo.configure(configuration)
     }
     
     override fun onRequestKaleyraVideoConnect() {
-        KaleyraVideo.connect("userId", accessTokenProvider = { requestDate: Date ->
-             Result.success("token")
-       })
+        KaleyraVideo.connect("userId") { requestToken("userId") }
     }
+    
+    override fun dependencies(): List<Class<out Initializer<*>>> = super.dependencies()
 }
 ```
 

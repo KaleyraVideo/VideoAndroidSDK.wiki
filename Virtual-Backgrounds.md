@@ -12,9 +12,13 @@ To update a company via REST api please refer to this [link](https://developers.
 
 ## Usage
 
-The virtual background extension is optional and can be imported adding the following dependency to your app's build.gradle file as well as the Kaleyra Video SDK.
+Be sure to add the virtual background action by adding it to the call actions as follows:
 
-```groovy
-implementation(platform("com.kaleyra:video-sdk-bom:$kaleyraVideoSdkVersion"))
-implementation "kaleyra:video-extension-virtual-background"
+```kotlin
+// add virtual background call ui action
+KaleyraVideo.conference.callActions = 
+  CallUI.Action.default + CallUI.Action.CameraEffects
+  
+// or by adding all available ui actions 
+KaleyraVideo.conference.callActions = CallUI.Action.all
 ```

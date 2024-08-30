@@ -18,9 +18,13 @@ We highly recommend to implement push notifications in your app in oder to recei
 > (Discover how your backend can be notified with upcoming call events registering event hook *on_call_incoming* here: [Available WebHooks](https://developers.kaleyra.io/reference/video-v2-webhook-post#callbacks)).
 
 ## Client side steps required:
+
 - Whenever your app uses **FCM** or **Huawei** push services (or wrapper libs such as OneSignal and others) the notification payload will be automatically intercepted by the SDK and displayed.
-- The only required step is to implement the **abstract service KaleyraVideoService** as explained [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Configure-KaleyraVideoSDK#kaleyravideoservice), in order to configure and connect the Kaleyra Video SDK after the notification payload has been intercepted to properly prompt incoming calls to the user or display new chat messages as android notifications.
+
+- The only required step is to implement the **abstract App Initializer KaleyraVideoInitializer** as explained [here](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Configure-KaleyraVideoSDK#KaleyraVideoInitializer), in order to configure and connect the Kaleyra Video SDK after the notification payload has been intercepted to properly prompt incoming calls to the user or display new chat messages as android notifications.
+
 ---
+
 > [!TIP]
 > If your use-case requires the interception of the notifacation you should follow the [manual setup](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications#manual-handling-strategy)
 

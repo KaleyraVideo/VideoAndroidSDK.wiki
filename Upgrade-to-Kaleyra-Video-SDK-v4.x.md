@@ -461,32 +461,57 @@ call.disableProximity = true // or false
 #### BackCamera/RearCamera as Default
 
 ```kotlin
-MainScope().launch {
-    val camera = call.inputs.available.first { it is Input.Camera.Internal }
-    camera.lenses.firstOrNull{ it.isRear }?.let{ camera.setLens(it) }
-}
+KaleyraVideo.conference.call.onEach {
+  it.inputs.useBackCamera()
+}.launchIn(MainScope())
 ```
 
 ####  User Identity Verification **Has been removed**
 
-## KaleyraVideoService
-Please add this abstract service in order to handle edge cases when the Token expires and the application has been murdered from the user or the system.
-Add the following service to the **AndroidManifest.xml** inside the application tag
+## KaleyraVideoInitializer
+
+Please add and implement this abstract App Initializer in order to handle edge cases when the connection token expires and the application has been killed from the user or from the system.
+Add the following App Initializer to the **AndroidManifest.xml** inside the application tag
+
 ```xml
-<service  
-  android:name=".DemoAppKaleyraVideoService"  
-  android:exported="false">  
-    <intent-filter>  
-        <!-- Do not modify this -->  
-  <action android:name="kaleyra_collaboration_configure" />  
-    </intent-filter>  
-</service>
+<!-- app manifest -->
+
+<application>
+[...]
+  <provider
+    android:name="androidx.startup.InitializationProvider"
+    android:authorities="${applicationId}.androidx-startup"
+    android:exported="false"
+    tools:node="merge">
+      <meta-data
+        android:name="com.kaleyra.demo_video_sdk.DemoAppKaleyraVideoInitializer"
+        android:value="androidx.startup" />
+  </provider>
+</application>
 ```
+
+Implement the App Initializer as follows:
+
 ```kotlin
-class DemoAppKaleyraVideoService : KaleyraVideoService() {  
-    override suspend fun onRequestKaleyraVideoConfigure(): Unit {
-        // here you should configure the SDK
-    } 
+// KaleyraVideoInitializer implementation
+
+class DemoAppKaleyraVideoInitializer : KaleyraVideoInitializer() {
+    
+    override fun onRequestKaleyraVideoConfigure() {
+        if (KaleyraVideo.isConfigured) return
+        val configuration = Configuration(
+            "appId",
+            Environment.Production,
+            Region.Europe
+        )
+        KaleyraVideo.configure(configuration)
+    }
+    
+    override fun onRequestKaleyraVideoConnect() {
+        KaleyraVideo.connect("userId") { requestToken("userId") }
+    }
+    
+    override fun dependencies(): List<Class<out Initializer<*>>> = super.dependencies()
 }
 ```
 
@@ -509,14 +534,18 @@ Since every client had to provide a *Theme* implementation in order to customize
 ### Client Theme customization
 
 ```kotlin
-KaleyraVideo.theme = CompanyUI.Theme(
-	fontFamily = androidx.compose.ui.text.font.FontFamily.SansSerif,
-	defaultStyle = CompanyUI.Theme.DefaultStyle.System,
-	day = CompanyUI.Theme.Style(
-		logo = Uri.parse("https.//example.com/your-logo.png"), 
-		colors = CompanyUI.Theme.Colors(secondary = Color(0xFF0087E2))),
-	night = CompanyUI.Theme.Style(
-		logo = Uri.parse("https.//example.com/your-logo.png"), 
-		colors = CompanyUI.Theme.Colors(secondary = Color.Yellow))
+val themeColorSeed = Color(0xFF0087E2).toArgb()
+KaleyraVideo.theme =
+  CompanyUI.Theme(
+    fontFamily = androidx.compose.ui.text.font.FontFamily.SansSerif,
+    defaultStyle = CompanyUI.Theme.DefaultStyle.System,
+    day = CompanyUI.Theme.Style(
+      logo = Uri.parse("https.//example.com/your-logo.png"),
+      colors = CompanyUI.Theme.Colors.Seed(color = themeColorSeed)
+    ),
+    night = CompanyUI.Theme.Style(
+      logo = Uri.parse("https.//example.com/your-logo.png"),
+      colors = CompanyUI.Theme.Colors.Seed(color = themeColorSeed)
+    )
 )
 ```

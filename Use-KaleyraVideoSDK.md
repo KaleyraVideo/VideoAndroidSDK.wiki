@@ -16,35 +16,36 @@ val configuration = Configuration(
     )
 KaleyraVideo.configure(configuration)
 ```
-### KaleyraVideoService
+### KaleyraVideoInitializer
 
-It is **strongly recommended** to implement the **abstract service <i>KaleyraVideoService</i>** in order to be notified whenever the KaleyraVideoSDk needs to be configured and connected.
+It is **strongly recommended** to implement the **abstract App Initializer <i>KaleyraVideoInitializer</i>** in order to be notified whenever the KaleyraVideoSDk needs to be configured and connected.
 
-The implementation of the **abstract service <i>KaleyraVideoService</i>** is useful for some edge cases such as when the app has been killed from the operating system and then a notification (e.g. kaleyra video or chat notifications) is triggering the app restart but the <i>KaleyraVideo.configure(configuration)</i> and <i>KaleyraVideo.connect(userId) { requestToken(loggedUserId) }</i> methods have not been called.
+The implementation of the **abstract App Initializer <i>KaleyraVideoInitializer</i>** is useful for some edge cases such as when the app has been killed from the operating system and then a notification (e.g. kaleyra video or chat notifications) is triggering the app restart but the <i>KaleyraVideo.configure(configuration)</i> and <i>KaleyraVideo.connect(userId) { requestToken(loggedUserId) }</i> methods have not been called.
 
-To implement the **abstract service <i>KaleyraVideoService</i>** please refer to the following snippet:
+To implement the **abstract App Initializer <i>KaleyraVideoInitializer</i>** please refer to the following snippet:
 
 ```xml
 
 <!-- app manifest -->
 
-<service
-    android:name=".DemoAppKaleyraVideoService"
-    android:exported="false">
-        <intent-filter>
-            <!-- 
-              Do not modify this, the action must be set with value "kaleyra_video_sdk_configure" 
-              to let this service be started from the KaleyraVideoSDK
-            -->
-            <action android:name="kaleyra_video_sdk_configure" />
-        </intent-filter>
-</service>
+<application>
+[...]
+  <provider
+    android:name="androidx.startup.InitializationProvider"
+    android:authorities="${applicationId}.androidx-startup"
+    android:exported="false"
+    tools:node="merge">
+      <meta-data
+        android:name="com.kaleyra.demo_video_sdk.DemoAppKaleyraVideoInitializer"
+        android:value="androidx.startup" />
+  </provider>
+</application>
 ```
 
 ```kotlin
-// KaleyraVideoService implementation
+// KaleyraVideoInitializer implementation
 
-class DemoAppKaleyraVideoService : KaleyraVideoService() {
+class DemoAppKaleyraVideoInitializer : KaleyraVideoInitializer() {
     
     override fun onRequestKaleyraVideoConfigure() {
         if (KaleyraVideo.isConfigured) return
@@ -59,6 +60,8 @@ class DemoAppKaleyraVideoService : KaleyraVideoService() {
     override fun onRequestKaleyraVideoConnect() {
         KaleyraVideo.connect("userId") { requestToken("userId") }
     }
+    
+    override fun dependencies(): List<Class<out Initializer<*>>> = super.dependencies()
 }
 ```
 

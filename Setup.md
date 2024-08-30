@@ -50,7 +50,7 @@ If your app needs to be updated to AndroidX please refer to: [https://developer.
 
 If your app is built using Kotlin language, please consider that the minimum supported language version for KaleyraVideo SDK is v1.9.0.
 
-KaleyraVideo SDK requires API 33, JDK 17, Java version 1.8 and has a minumin sdk version set on API 21.
+KaleyraVideo SDK requires API 34, JDK 17, Java version 1.8 and has a minumin sdk version set on API 21.
 
 ```groovy
 android {

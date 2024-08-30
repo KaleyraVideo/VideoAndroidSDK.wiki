@@ -12,7 +12,7 @@ A KaleyraVideo theme object can be updated at any time specifying following para
 - day colors and logo configuration
 - night colors and logo configuration
 
-Be aware that if the theme is not customized, the call will display as watermar the logo that has been provided to the company rest registration.
+Be aware that if the theme is not customized, the call will display as watermark the logo that has been provided to the company rest registration.
 
 ```kotlin
 val themeColorSeed = Color(0xFF0087E2).toArgb()

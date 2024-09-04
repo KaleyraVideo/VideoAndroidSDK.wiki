@@ -470,32 +470,31 @@ KaleyraVideo.conference.call.onEach {
 
 ## KaleyraVideoInitializer
 
-Please add and implement this abstract App Initializer in order to handle edge cases when the connection token expires and the application has been killed from the user or from the system.
-Add the following App Initializer to the **AndroidManifest.xml** inside the application tag
+Please add and implement abstract class KaleyraVideoInitializer in order to handle edge cases when the connection token expires and the application has been killed from the user or from the system.
+Add the following metadata to the **AndroidManifest.xml** inside the application tag. The metadata is needed in order to instantiate your KaleyraVideoInitializer class from within the SDK.
 
 ```xml
 <!-- app manifest -->
 
 <application>
-[...]
-  <provider
-    android:name="androidx.startup.InitializationProvider"
-    android:authorities="${applicationId}.androidx-startup"
-    android:exported="false"
-    tools:node="merge">
-      <meta-data
-        android:name="com.kaleyra.demo_video_sdk.DemoAppKaleyraVideoInitializer"
-        android:value="androidx.startup" />
-  </provider>
+
+	[...]
+
+	<meta-data
+		android:name="kaleyra_video_initializer"
+		android:value="com.example.app.AppKaleyraVideoInitializer" /> <!-- path to your KaleyraVideInitializer implementation -->
+
 </application>
 ```
 
 Implement the App Initializer as follows:
 
 ```kotlin
+package com.example.app
+
 // KaleyraVideoInitializer implementation
 
-class DemoAppKaleyraVideoInitializer : KaleyraVideoInitializer() {
+class AppAppKaleyraVideoInitializer : KaleyraVideoInitializer() {
     
     override fun onRequestKaleyraVideoConfigure() {
         if (KaleyraVideo.isConfigured) return
@@ -511,7 +510,6 @@ class DemoAppKaleyraVideoInitializer : KaleyraVideoInitializer() {
         KaleyraVideo.connect("userId") { requestToken("userId") }
     }
     
-    override fun dependencies(): List<Class<out Initializer<*>>> = super.dependencies()
 }
 ```
 

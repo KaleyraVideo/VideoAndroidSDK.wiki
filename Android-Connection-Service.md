@@ -16,7 +16,7 @@ KaleyraVideo.conference.connectionServiceOption = ConnectionServiceOption.Enforc
 KaleyraVideo.conference.connectionServiceOption = ConnectionServiceOption.Disabled
 ```
 
-- **Enabled**: if running android version is > api 28, PHONE permission will be required when the call UI appears, if denied, or running android version is < api 28, the call will be connected anyway and it will be used the legacy audio session in order di route and display audio devices. 
+- **Enabled**: if running android version is > api 28, PHONE permission will be required when the call UI appears, if denied, or running android version is < api 28, the call will be connected anyway and it will be used the legacy audio session in order to route and display audio devices. 
 
 - **Enforced**: if running android version is > api 28, PHONE permission will be required when the call UI appears, if denied the call is automatically ended.
 

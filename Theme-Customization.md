@@ -18,8 +18,8 @@ Be aware that if the theme is not customized, the call will display as watermark
 val brandColorSeed = ColorResource(Color(0xFF2A638A).toArgb())
 val brandLogoUri = getYourBrandLogoUri()
 KaleyraVideo.theme = Theme(
-  logo = Theme.Logo(URIResource(logoUri, logoUri)),
-  palette = Theme.Palette(seed = colorResourceSeed),
+  logo = Theme.Logo(URIResource(brandLogoUri, brandLogoUri)),
+  palette = Theme.Palette(seed = brandColorSeed),
   typography = Theme.Typography(fontFamily = KaleyraFontFamily.default),
   config = Theme.Config(style = Theme.Config.Style.System) // or force light mode with Theme.Config.Style.Light and dark with Theme.Config.Style.Dark
 )

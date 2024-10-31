@@ -15,18 +15,12 @@ A KaleyraVideo theme object can be updated at any time specifying following para
 Be aware that if the theme is not customized, the call will display as watermark the logo that has been provided to the company rest registration.
 
 ```kotlin
-val themeColorSeed = Color(0xFF0087E2).toArgb()
-KaleyraVideo.theme =
-  CompanyUI.Theme(
-    fontFamily = androidx.compose.ui.text.font.FontFamily.SansSerif,
-    defaultStyle = CompanyUI.Theme.DefaultStyle.System,
-    day = CompanyUI.Theme.Style(
-      logo = Uri.parse("https.//example.com/your-logo.png"),
-      colors = CompanyUI.Theme.Colors.Seed(color = themeColorSeed)
-    ),
-    night = CompanyUI.Theme.Style(
-      logo = Uri.parse("https.//example.com/your-logo.png"),
-      colors = CompanyUI.Theme.Colors.Seed(color = themeColorSeed)
-    )
+val brandColorSeed = ColorResource(Color(0xFF2A638A).toArgb())
+val brandLogoUri = getYourBrandLogoUri()
+KaleyraVideo.theme = Theme(
+  logo = Theme.Logo(URIResource(logoUri, logoUri)),
+  palette = Theme.Palette(seed = colorResourceSeed),
+  typography = Theme.Typography(fontFamily = KaleyraFontFamily.default),
+  config = Theme.Config(style = Theme.Config.Style.System) // or force light mode with Theme.Config.Style.Light and dark with Theme.Config.Style.Dark
 )
 ```

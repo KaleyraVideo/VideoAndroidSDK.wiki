@@ -22,7 +22,7 @@ chat.state.onEach { chatState ->
 
 ## Update displayed chat actions
 
-Chat actions represents capabilities that are enabled on the chat UI.
+Chat actions represents the call buttons that are enabled on the chat UI top app bar.
 To update or modify the call actions please refer to the following snippet:
 
 ```kotlin

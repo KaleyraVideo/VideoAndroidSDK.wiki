@@ -27,6 +27,17 @@ To update or modify the call actions please refer to the following snippet:
 
 ```kotlin
 KaleyraVideo.conversation.chatActions = ChatUI.Action.default
+
+// or set chat actions manually 
+
+KaleyraVideo.conversation.chatActions = setOf(
+  ChatUI.Action.CreateCall(Call.PreferredType.audioVideo(), recordingType = Call.Recording.manual()),
+  ChatUI.Action.CreateCall(Call.PreferredType.audioUpgradable(), recordingType = Call.Recording.automatic()),
+  ChatUI.Action.CreateCall(Call.PreferredType.audioVideo(),  maxDuration = 120, recordingType = Call.Recording.disabled()),
+)
+
+// `maxDuration` optional parameter represents the maximum duration of the call in seconds, if not set it will have indeterminate duration
+// `recordingType` optional parameter represents the recording type of the call, if not set call will not be recorded
 ```
 
 Please follow the [ChatUI.Action documentation](https://kaleyravideo.github.io/VideoAndroidSDK/video-common-ui/com.kaleyra.video_common_ui/-chat-u-i/-action/index.html) to get all the available actions.

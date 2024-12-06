@@ -228,7 +228,15 @@ startActivity(callIntent)
 <td>
 
 ```kotlin
-KaleyraVideo.conversation.chat(currentActivity, listOf("userB")) : Result<Chat>
+// this will create the unique chat between logged user and "userB"
+KaleyraVideo.conversation.chat(currentActivity, userId = "userB") : Result<Chat>
+
+// this will create the unique chat between logged user, "userB" and "userC"
+KaleyraVideo.conversation.chat(currentActivity, userIds = listOf("userB", "userC")): Result<ChatUI> 
+
+// this will always create a new group chat between logged user, "userB" and "userC" with the 
+// group chat friendly name set as "soccer team!"
+KaleyraVideo.conversation.chat(currentActivity, userIds = listOf("userB", "userC"), friendlyName = "soccer team!"): Result<ChatUI> 
 ```
 </td>
 <td>

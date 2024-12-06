@@ -9,7 +9,19 @@ KaleyraVideo.conversation.chats.onEach {  }.launchIn(MainScope())
 To start a chat please refer to the following snippet
 
 ```kotlin 
-KaleyraVideo.conversation.chat(currentActivity, listOf("userB")): Result<ChatUI> 
+KaleyraVideo.conversation.chat(currentActivity, userId = "userB"): Result<ChatUI> 
+```
+
+## Place a group chat
+To start a group chat please refer to the following snippet
+
+```kotlin 
+// this will create the unique chat between logged user, "userB" and "userC"
+KaleyraVideo.conversation.chat(currentActivity, userIds = listOf("userB", "userC")): Result<ChatUI> 
+
+// this will always create a new group chat between logged user, "userB" and "userC" with the 
+// group chat friendly name set as "soccer team!"
+KaleyraVideo.conversation.chat(currentActivity, userIds = listOf("userB", "userC"), friendlyName = "soccer team!"): Result<ChatUI> 
 ```
 ## Listen for chat events/errors
 To observe a chat that has started, has ended or has ended with an error is it necessary to listen for the chat state flow.

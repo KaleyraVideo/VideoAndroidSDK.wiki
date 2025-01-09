@@ -1,4 +1,4 @@
-Custom **_floating messages_** can be displayed on the call UI to show a message and and a call-to-action. The body of the floating message, as well as the button's text, icon and action, can be customized by setting the relevant parameters on the message object.
+Custom **_floating messages_** can be displayed on the call UI to show a message and a call-to-action. The body of the floating message, as well as the button's text, icon and action, can be customized by setting the relevant parameters on the message object.
 
 To display a custom floating message on the call UI, refer to the following code snippet:
 

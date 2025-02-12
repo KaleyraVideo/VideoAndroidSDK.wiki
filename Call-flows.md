@@ -8,21 +8,22 @@ KaleyraVideo.conference.call.onEach { call ->
 }.launchIn(MainScope())
 ```
 
-## Update displayed call actions
+## Update displayed call buttons
 
-Call actions represents capabilities that are enabled on the call UI.
+Call buttons represents capabilities that are enabled on the call UI.
 To update or modify the call actions please refer to the following snippet:
 
 ```kotlin
-KaleyraVideo.conference.callActions = 
-  CallUI.Action.default + 
-  CallUI.Action.FileShare + 
-  CallUI.Action.Whiteboard + 
-  CallUI.Action.ScreenShare.UserChoice + // or CallUI.Action.ScreenShare.App or CalUI.Action.ScreenShare.WholeDevice
-  CallUI.Action.CameraEffects
+KaleyraVideo.conference.call.onEach { ongoingCall ->
+                
+	ongoingCall.buttonsProvider = { defaultButtons ->
+		defaultButtons + CallUI.Button.FileShare
+	}
+                
+}.launchIn(MainScope())
 ```
 
-Please follow the [CallUI.Action documentation](https://kaleyravideo.github.io/VideoAndroidSDK/video-common-ui/com.kaleyra.video_common_ui/-call-u-i/-action/index.html) to get all the available actions.
+Please follow the [CallUI.Action documentation](https://kaleyravideo.github.io/VideoAndroidSDK/video-common-ui/com.kaleyra.video_common_ui/-call-u-i/-Button/index.html) to get all the available button.
 
 ## Observe call events
 
@@ -54,11 +55,11 @@ call.recording.flatMapLatest { it.state }.onEach { callRecordingState ->
 }.launchIn(MainScope())
 ```
 
-## Call UI Display Mode
+## Call UI Presentation mode Mode
 
-It's possible to change how the call UI should be displayed while the Bandyer SDK has an ongoing call.
+It's possible to change how the call UI should be presented while the Bandyer SDK has an ongoing call.
 
-The call UI can be displayed in the following display modes:
+The call UI can be presented in the following display modes:
 
 - **Foreground**: fullscreen call UI
 - **Background**: the call UI is active but running in the background and can be retrieved through recent apps' screen.
@@ -68,6 +69,6 @@ The display mode can be updated every time is needed when the call activity is c
 
 ```java
 KaleyraVideo.conference.call.onEach {
-   call.setDisplayMode(CallUI.DisplayMode.PictureInPicture) // CallUI.DisplayMode.Foreground, CallUI.DisplayMode.Background
+   call.change(CallUI.PresentationMode.PictureInPicture) // CallUI.PresentationMode.Foreground, CallUI.PresentationMode.Background
 }.launchIn(lifecycleScope)
 ```

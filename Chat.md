@@ -32,21 +32,28 @@ chat.state.onEach { chatState ->
 }.launchIn(MainScope())
 ```
 
-## Update displayed chat actions
+## Update displayed chat buttons
 
 Chat actions represents the call buttons that are enabled on the chat UI top app bar.
-To update or modify the call actions please refer to the following snippet:
+By default audio call button and audio upgradable to video call button will be placed on the chat UI.
+To update or modify the chat call actions please refer to the following snippet:
 
 ```kotlin
-KaleyraVideo.conversation.chatActions = ChatUI.Action.default
-
-// or set chat actions manually 
-
-KaleyraVideo.conversation.chatActions = setOf(
-  ChatUI.Action.CreateCall(Call.PreferredType.audioVideo(), recordingType = Call.Recording.manual()),
-  ChatUI.Action.CreateCall(Call.PreferredType.audioUpgradable(), recordingType = Call.Recording.automatic()),
-  ChatUI.Action.CreateCall(Call.PreferredType.audioVideo(),  maxDuration = 120, recordingType = Call.Recording.disabled()),
-)
+KaleyraVideo.conversation.chats.onEach { chats ->
+	chats.forEach {
+		it.buttonsProvider = { defaultButtons ->
+		
+			// return the default buttons 
+			// or update by providing a new set of chat buttons as shown below:
+			
+			setOf(
+				ChatUI.Button.Call(callType = Call.Type.audioVideo(), maxDuration = 90, recordingType = Call.Recording.Type.Automatic),
+				ChatUI.Button.Call(callType = Call.Type.audioUpgradable(), maxDuration = 90, recordingType = Call.Recording.Type.Automatic),
+				ChatUI.Button.Call(callType = Call.Type.audioOnly(), maxDuration = 90, recordingType = Call.Recording.Type.Automatic)
+			)
+		}
+	}
+}.launchIn(MainScope())
 
 // `maxDuration` optional parameter represents the maximum duration of the call in seconds, if not set it will have indeterminate duration
 // `recordingType` optional parameter represents the recording type of the call, if not set call will not be recorded

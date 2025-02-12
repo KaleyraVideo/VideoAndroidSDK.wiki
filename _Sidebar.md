@@ -6,6 +6,7 @@
    * [Get your credentials](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#get-your-credentials)
    * [Add dependency](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#add-dependency)
    * [Android Studio Project Setup](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Setup#android-studio-project-setup)
+   
 ### Quick start guide | Use Cases
    * [Receive calls (outbound calls)](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Receive-calls-(outbound-calls))  
      - [Handle Push Notifications](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Handle-Push-Notifications) 
@@ -33,6 +34,7 @@
    * [Observe events](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#update-displayed-call-actions)
    * [Change display mode](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Flows#call-ui-display-mode)
    * [Floating messages](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Floating-messages)
+   * [Call Buttons](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Buttons)
    * [Android Connection Service](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Android-Connection-Service)
 
 ### Conversation - Chat

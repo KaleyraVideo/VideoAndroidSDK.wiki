@@ -188,7 +188,7 @@ startActivity(callIntent)
 // call.id
 // call.creationDate
 // call.state
-// call.preferredType
+// call.type
 // call.participants
 // call.time.maxDuration, call.time.elapsed, call.time.remaining
 // call.inputs
@@ -261,8 +261,12 @@ SDK actions definition has been strongly simplified
 <td>
 
 ```kotlin
-KaleyraVideo.conference.callActions 
-    = CallUI.Action.default + FileShare
+KaleyraVideo.conference.call.onEach { ongoingCall ->
+	ongoingCall.buttonsProvider { defaultButtons ->
+		 defaultButtons + CallUI.Buttons.FileShare
+	}
+}.launchIn(MainScope()) 
+
 ```
 </td>
 <td>
@@ -303,8 +307,13 @@ BandyerSDK.getInstance().configure(
 <td>
 
 ```kotlin
-KaleyraVideo.conversation.chatActions 
-    = ChatUI.Action.default
+KaleyraVideo.conversation.chats.onEach { chats ->
+	chats.forEach {
+		it.buttonsProvider = { defaultButtons ->
+			defaultButtons + ChatUI.Button.Call(Call.Type.audioVideo())
+		}
+	}
+}.launchIn(MainScope())
 ```
 </td>
 <td>

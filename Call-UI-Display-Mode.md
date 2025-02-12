@@ -10,6 +10,8 @@ The display mode can be updated every time is needed when the call activity is c
 
 ```java
 KaleyraVideo.conference.call.onEach {
-   call.setDisplayMode(CallUI.DisplayMode.PictureInPicture) // CallUI.DisplayMode.Foreground, CallUI.DisplayMode.Background
+
+   call.change(CallUI.PresentationMode.PictureInPicture) // CallUI.PresentationMode.Foreground, CallUI.PresentationMode.Background
+
 }.launchIn(lifecycleScope)
 ```

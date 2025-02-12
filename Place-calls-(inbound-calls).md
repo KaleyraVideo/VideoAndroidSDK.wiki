@@ -69,8 +69,8 @@ class AppKaleyraVideoInitializer : KaleyraVideoInitializer() {
 
 ```kotlin
 val callUI: Result<CallUI> = KaleyraVideo.conference.call(listOf("userB")) {
-    preferredType = Call.PreferredType.audioVideo() // or audioUpgradable(), audioOnly() 
-    // recordingType = Call.Recording.Type.manual() /* or Call.Recording.Type.automatic() */
+    callType = Call.Type.audioVideo() // or audioUpgradable(), audioOnly() 
+    // recordingType = Call.Recording.Type.Manual /* or Call.Recording.Type.Automatic */
     // maxDuration = 60L /* max duration in seconds >= 60 */
 }.getOrNull()
 ```

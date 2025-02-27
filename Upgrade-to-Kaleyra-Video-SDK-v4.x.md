@@ -164,7 +164,7 @@ Please follow the client side requirements as specified [here](https://github.co
 ```kotlin
 KaleyraVideo.conference.call(listOf("userB")) { // vararg
   callType = Call.Type.AudioOnly // Call.Type.AudioUpgradable, Call.Type.AudioVideo
-    // recordingType = Call.Recording.Type.manual() // Call.Recording.Type.automatic()
+    // recordingType = Call.Recording.Type.Manual // Call.Recording.Type.Automatic
     // maxDuration = 60L // in seconds >= 60
 }: Result<Call>
 ```

@@ -23,7 +23,7 @@ KaleyraVideo.conference.call.onEach { ongoingCall ->
 }.launchIn(MainScope())
 ```
 
-Please follow the [CallUI.Action documentation](https://kaleyravideo.github.io/VideoAndroidSDK/video-common-ui/com.kaleyra.video_common_ui/-call-u-i/-Button/index.html) to get all the available button.
+Please follow the [CallUI.Button documentation](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Buttons) to get all the available button.
 
 ## Observe call events
 

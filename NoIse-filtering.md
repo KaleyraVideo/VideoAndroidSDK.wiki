@@ -1,5 +1,3 @@
-**Noise Filtering**
-
 Starting from version **v4.10.0**, a new optional extension is available to enhance the in-call experience by improving audio quality through noise filtering.  
 This feature leverages an advanced AI-based model called **DeepFilterNet**. More information about **DeepFilterNet** can be found [here](https://github.com/Rikorose/DeepFilterNet).
 

@@ -36,7 +36,7 @@
    * [Floating messages](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Floating-messages)
    * [Call Buttons](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Call-Buttons)
    * [Android Connection Service](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Android-Connection-Service)
-   * [AI Noise Filtering](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Android-Noise-Filtering)
+   * [AI Noise Filtering](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Noise-Filtering)
 
 ### Conversation - Chat
    * [Get active chats](https://github.com/KaleyraVideo/VideoAndroidSDK/wiki/Chat#get-active-chats)

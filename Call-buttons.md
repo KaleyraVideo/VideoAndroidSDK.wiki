@@ -75,6 +75,26 @@ KaleyraVideo.conference.call.onEach { ongoingCall ->
 }.launchIn(MainScope())
 ```
 
+## Sort Buttons
+
+Starting from v4.10.0, an API has been introduced to support default sorting of provider buttons using a `Comparator<CallUI.Button>`. This ensures a consistent and user-friendly ordering of call UI buttons.
+
+To apply the default sorting, use the Kotlin `toSortedSet(comparator)` API with the provided default comparator.
+
+```kotlin
+ongoingCall.buttonsProvider = { callButtons ->
+
+  (callButtons + CallUI.Button.Custom(
+    CallUI.Button.Custom.Configuration(
+      text = "Button",
+      icon = R.drawable.logo,
+      action = { /* Your custom action */ }
+    ))
+  ).toSortedSet(CallUI.Button.Collections.Comparators.Default)
+
+}
+```
+
 # Custom buttons
 
 The Kaleyra Video SDK allows you to add custom buttons to the call controls interface. Here's an example:

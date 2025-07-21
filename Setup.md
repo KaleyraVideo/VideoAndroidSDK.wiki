@@ -51,7 +51,8 @@ If your app needs to be updated to AndroidX please refer to: [https://developer.
 If your app is built using Kotlin language, please consider that the minimum supported language version for KaleyraVideo SDK is v1.9.0.
 
 KaleyraVideo SDK requires API 34, JDK 17, Java version 1.8 and has a minumin sdk version set on API 21.
-In addition it is required to add desugaring library as shown below:
+
+In addition, if your minimum Android Sdk version is < 24, it is required to add desugaring library as shown below:
 
 ```groovy
 android {
@@ -67,7 +68,7 @@ android {
    }
    
     compileOptions {
-        coreLibraryDesugaringEnabled true
+        coreLibraryDesugaringEnabled true // if your app targets API 21 as minimumSdkVersion
         sourceCompatibility JavaVersion.VERSION_1_8
         targetCompatibility JavaVersion.VERSION_1_8
     }
@@ -78,7 +79,7 @@ android {
 
       [...]
 
-      coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5'
+      coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5' // if your app targets API 21 as minimumSdkVersion
     }
 
 }
